@@ -1,4 +1,4 @@
-module solod.dev
+module github.com/BrownNPC/solod
 
 go 1.26
 
