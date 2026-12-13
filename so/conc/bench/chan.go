@@ -1,9 +1,9 @@
 package conc_bench
 
 import (
-	"solod.dev/so/conc"
-	"solod.dev/so/mem"
-	"solod.dev/so/testing"
+	"github.com/BrownNPC/solod/so/conc"
+	"github.com/BrownNPC/solod/so/mem"
+	"github.com/BrownNPC/solod/so/testing"
 )
 
 // chanCap is the buffer size of the uncontended channel.

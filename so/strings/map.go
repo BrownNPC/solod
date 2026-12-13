@@ -5,9 +5,9 @@
 package strings
 
 import (
-	"solod.dev/so/mem"
-	"solod.dev/so/unicode"
-	"solod.dev/so/unicode/utf8"
+	"github.com/BrownNPC/solod/so/mem"
+	"github.com/BrownNPC/solod/so/unicode"
+	"github.com/BrownNPC/solod/so/unicode/utf8"
 )
 
 // RuneFunc maps a rune to another rune. If mapping returns

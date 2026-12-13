@@ -11,7 +11,7 @@
 // [bufio]: https://github.com/golang/go/blob/go1.26.2/src/bufio
 package bufio
 
-import "solod.dev/so/errors"
+import "github.com/BrownNPC/solod/so/errors"
 
 // DefaultBufSize is the default buffer size used by [NewReader] and [NewWriter].
 const DefaultBufSize = 4096

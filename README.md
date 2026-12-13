@@ -33,9 +33,9 @@ This Go code in a file `main.go`:
 package main
 
 import (
-    "solod.dev/so/conc"
-    "solod.dev/so/mem"
-    "solod.dev/so/sync/atomic"
+    "github.com/BrownNPC/solod/so/conc"
+    "github.com/BrownNPC/solod/so/mem"
+    "github.com/BrownNPC/solod/so/sync/atomic"
 )
 
 // Account is a thread-safe money account.
@@ -127,14 +127,14 @@ Check out more examples in [Solod by example](https://github.com/solod-dev/examp
 Install the Solod command line tool:
 
 ```
-go install solod.dev/cmd/so@latest
+go install github.com/BrownNPC/solod/cmd/so@latest
 ```
 
 Create a new Go project and add the Solod dependency to use the Solod standard library:
 
 ```
 go mod init example
-go get solod.dev@latest
+go get github.com/BrownNPC/solod@latest
 ```
 
 Use `main` or a specific commit hash instead of `latest` to install the newest development version, not the latest tagged release.
@@ -146,7 +146,7 @@ Write regular Go code, but use Solod packages instead of the standard Go package
 ```go
 package main
 
-import "solod.dev/so/math"
+import "github.com/BrownNPC/solod/so/math"
 
 func main() {
     ans := math.Sqrt(1764)

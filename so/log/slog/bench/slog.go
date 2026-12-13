@@ -1,8 +1,8 @@
 package slog_bench
 
 import (
-	"solod.dev/so/log/slog"
-	"solod.dev/so/testing"
+	"github.com/BrownNPC/solod/so/log/slog"
+	"github.com/BrownNPC/solod/so/testing"
 )
 
 //so:volatile

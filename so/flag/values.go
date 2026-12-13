@@ -4,7 +4,7 @@
 
 package flag
 
-import "solod.dev/so/strconv"
+import "github.com/BrownNPC/solod/so/strconv"
 
 // -- bool Value
 type boolValue bool

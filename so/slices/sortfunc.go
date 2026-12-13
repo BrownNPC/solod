@@ -5,7 +5,7 @@
 package slices
 
 import (
-	"solod.dev/so/math/bits"
+	"github.com/BrownNPC/solod/so/math/bits"
 )
 
 type sortedHint int // hint for pdqsort when choosing the pivot

@@ -5,8 +5,8 @@
 package fmt_test
 
 import (
-	"solod.dev/so/fmt"
-	"solod.dev/so/strings"
+	"github.com/BrownNPC/solod/so/fmt"
+	"github.com/BrownNPC/solod/so/strings"
 )
 
 func ExamplePrint() {

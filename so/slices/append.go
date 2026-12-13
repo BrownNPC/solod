@@ -1,8 +1,8 @@
 package slices
 
 import (
-	"solod.dev/so/c"
-	"solod.dev/so/mem"
+	"github.com/BrownNPC/solod/so/c"
+	"github.com/BrownNPC/solod/so/mem"
 )
 
 // Append appends elements to a heap-allocated slice, growing it if needed.

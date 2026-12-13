@@ -1,11 +1,11 @@
 package net
 
 import (
-	"solod.dev/so/c"
-	"solod.dev/so/mem"
-	"solod.dev/so/net/netip"
-	"solod.dev/so/strconv"
-	"solod.dev/so/time"
+	"github.com/BrownNPC/solod/so/c"
+	"github.com/BrownNPC/solod/so/mem"
+	"github.com/BrownNPC/solod/so/net/netip"
+	"github.com/BrownNPC/solod/so/strconv"
+	"github.com/BrownNPC/solod/so/time"
 )
 
 // connState tells whether a connection or listener is usable. A socket cannot

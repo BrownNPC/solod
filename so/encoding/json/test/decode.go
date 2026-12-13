@@ -1,13 +1,13 @@
 package json_test
 
 import (
-	"solod.dev/so/bytes"
-	"solod.dev/so/encoding/json"
-	"solod.dev/so/errors"
-	"solod.dev/so/io"
-	"solod.dev/so/math"
-	"solod.dev/so/mem"
-	"solod.dev/so/testing"
+	"github.com/BrownNPC/solod/so/bytes"
+	"github.com/BrownNPC/solod/so/encoding/json"
+	"github.com/BrownNPC/solod/so/errors"
+	"github.com/BrownNPC/solod/so/io"
+	"github.com/BrownNPC/solod/so/math"
+	"github.com/BrownNPC/solod/so/mem"
+	"github.com/BrownNPC/solod/so/testing"
 )
 
 func TestDecodeScalars(t *testing.T) {

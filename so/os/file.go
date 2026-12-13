@@ -3,9 +3,9 @@ package os
 import (
 	"unsafe"
 
-	"solod.dev/so/c"
-	"solod.dev/so/io"
-	"solod.dev/so/mem"
+	"github.com/BrownNPC/solod/so/c"
+	"github.com/BrownNPC/solod/so/io"
+	"github.com/BrownNPC/solod/so/mem"
 )
 
 // Open flag constants.

@@ -4,8 +4,8 @@ package mem
 import (
 	"unsafe"
 
-	"solod.dev/so/c"
-	"solod.dev/so/errors"
+	"github.com/BrownNPC/solod/so/c"
+	"github.com/BrownNPC/solod/so/errors"
 )
 
 //so:embed mem.h

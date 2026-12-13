@@ -15,9 +15,9 @@
 package path
 
 import (
-	"solod.dev/so/bytealg"
-	"solod.dev/so/mem"
-	"solod.dev/so/strings"
+	"github.com/BrownNPC/solod/so/bytealg"
+	"github.com/BrownNPC/solod/so/mem"
+	"github.com/BrownNPC/solod/so/strings"
 )
 
 // Clean returns the shortest path name equivalent to path

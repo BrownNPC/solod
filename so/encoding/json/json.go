@@ -62,7 +62,7 @@
 // open with nothing left to send, such as a socket, that read blocks.
 package json
 
-import "solod.dev/so/errors"
+import "github.com/BrownNPC/solod/so/errors"
 
 // MaxDepth is the deepest nesting of objects and arrays the Encoder and Decoder
 // accept. Going deeper yields [ErrDepth]. The decoder tracks nesting in a fixed

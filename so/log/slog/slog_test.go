@@ -6,10 +6,10 @@ import (
 	"testing"
 	stdtime "time"
 
+	"github.com/BrownNPC/solod/so/math"
+	"github.com/BrownNPC/solod/so/strings"
+	"github.com/BrownNPC/solod/so/time"
 	"github.com/nalgeon/be"
-	"solod.dev/so/math"
-	"solod.dev/so/strings"
-	"solod.dev/so/time"
 )
 
 // The accessors of Value. Each one accepts a single kind and panics on any

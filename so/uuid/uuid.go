@@ -17,12 +17,12 @@
 package uuid
 
 import (
-	"solod.dev/so/bytes"
-	"solod.dev/so/crypto/crand"
-	"solod.dev/so/encoding/binary"
-	"solod.dev/so/encoding/hex"
-	"solod.dev/so/errors"
-	"solod.dev/so/time"
+	"github.com/BrownNPC/solod/so/bytes"
+	"github.com/BrownNPC/solod/so/crypto/crand"
+	"github.com/BrownNPC/solod/so/encoding/binary"
+	"github.com/BrownNPC/solod/so/encoding/hex"
+	"github.com/BrownNPC/solod/so/errors"
+	"github.com/BrownNPC/solod/so/time"
 )
 
 // Length of a canonical UUID string.

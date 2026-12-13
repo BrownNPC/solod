@@ -1,9 +1,9 @@
 package cmp_test
 
 import (
-	"solod.dev/so/cmp"
-	"solod.dev/so/math"
-	"solod.dev/so/testing"
+	"github.com/BrownNPC/solod/so/cmp"
+	"github.com/BrownNPC/solod/so/math"
+	"github.com/BrownNPC/solod/so/testing"
 )
 
 // ID is a named type over a supported type.

@@ -1,9 +1,9 @@
 package os_test
 
 import (
-	"solod.dev/so/os"
-	"solod.dev/so/testing"
-	"solod.dev/so/time"
+	"github.com/BrownNPC/solod/so/os"
+	"github.com/BrownNPC/solod/so/testing"
+	"github.com/BrownNPC/solod/so/time"
 )
 
 func TestStat_File(t *testing.T) {

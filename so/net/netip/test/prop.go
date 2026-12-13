@@ -5,8 +5,8 @@
 package netip_test
 
 import (
-	"solod.dev/so/net/netip"
-	"solod.dev/so/testing"
+	"github.com/BrownNPC/solod/so/net/netip"
+	"github.com/BrownNPC/solod/so/testing"
 )
 
 // A propCase is one case of the address property methods.

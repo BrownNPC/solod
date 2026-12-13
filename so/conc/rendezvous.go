@@ -1,9 +1,9 @@
 package conc
 
 import (
-	"solod.dev/so/mem"
-	"solod.dev/so/sync"
-	"solod.dev/so/time"
+	"github.com/BrownNPC/solod/so/mem"
+	"github.com/BrownNPC/solod/so/sync"
+	"github.com/BrownNPC/solod/so/time"
 )
 
 // Rendezvous is the non-generic engine behind an unbuffered [Chan]:

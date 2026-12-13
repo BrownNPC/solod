@@ -4,7 +4,7 @@
 
 package strconv
 
-import "solod.dev/so/math/bits"
+import "github.com/BrownNPC/solod/so/math/bits"
 
 var uint64pow10 = [...]uint64{
 	1, 1e1, 1e2, 1e3, 1e4, 1e5, 1e6, 1e7, 1e8, 1e9,

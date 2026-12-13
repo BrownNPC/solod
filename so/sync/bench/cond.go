@@ -1,10 +1,10 @@
 package sync_bench
 
 import (
-	"solod.dev/so/conc"
-	"solod.dev/so/mem"
-	"solod.dev/so/sync"
-	"solod.dev/so/testing"
+	"github.com/BrownNPC/solod/so/conc"
+	"github.com/BrownNPC/solod/so/mem"
+	"github.com/BrownNPC/solod/so/sync"
+	"github.com/BrownNPC/solod/so/testing"
 )
 
 // condState is the shared rendezvous state for the Cond benchmark: a mutex,

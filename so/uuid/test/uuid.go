@@ -1,10 +1,10 @@
 package uuid_test
 
 import (
-	"solod.dev/so/encoding/binary"
-	"solod.dev/so/testing"
-	"solod.dev/so/time"
-	"solod.dev/so/uuid"
+	"github.com/BrownNPC/solod/so/encoding/binary"
+	"github.com/BrownNPC/solod/so/testing"
+	"github.com/BrownNPC/solod/so/time"
+	"github.com/BrownNPC/solod/so/uuid"
 )
 
 const (

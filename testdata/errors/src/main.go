@@ -1,7 +1,7 @@
 package main
 
 import (
-	"solod.dev/so/errors"
+	"github.com/BrownNPC/solod/so/errors"
 )
 
 var ErrOutOfTea = errors.New("no more tea available")

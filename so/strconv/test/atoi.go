@@ -1,8 +1,8 @@
 package strconv_test
 
 import (
-	"solod.dev/so/strconv"
-	"solod.dev/so/testing"
+	"github.com/BrownNPC/solod/so/strconv"
+	"github.com/BrownNPC/solod/so/testing"
 )
 
 // A parseUint64Case is a test case of ParseUint with a base and a bit size.

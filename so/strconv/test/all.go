@@ -1,8 +1,8 @@
 package strconv_test
 
 import (
-	"solod.dev/so/math"
-	"solod.dev/so/strconv"
+	"github.com/BrownNPC/solod/so/math"
+	"github.com/BrownNPC/solod/so/strconv"
 )
 
 // The errors of the package, by number. A table holds the number instead of

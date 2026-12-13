@@ -3,10 +3,10 @@ package testing
 import (
 	"os" // for testing
 
-	"solod.dev/so/fmt"
-	"solod.dev/so/io"
-	"solod.dev/so/mem"
-	"solod.dev/so/strings"
+	"github.com/BrownNPC/solod/so/fmt"
+	"github.com/BrownNPC/solod/so/io"
+	"github.com/BrownNPC/solod/so/mem"
+	"github.com/BrownNPC/solod/so/strings"
 )
 
 //so:embed testing.h

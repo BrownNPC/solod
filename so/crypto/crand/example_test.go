@@ -5,8 +5,8 @@
 package crand_test
 
 import (
-	"solod.dev/so/crypto/crand"
-	"solod.dev/so/fmt"
+	"github.com/BrownNPC/solod/so/crypto/crand"
+	"github.com/BrownNPC/solod/so/fmt"
 )
 
 func ExampleRead() {

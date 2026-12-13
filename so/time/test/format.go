@@ -5,9 +5,9 @@
 package time_test
 
 import (
-	"solod.dev/so/runtime"
-	"solod.dev/so/testing"
-	"solod.dev/so/time"
+	"github.com/BrownNPC/solod/so/runtime"
+	"github.com/BrownNPC/solod/so/testing"
+	"github.com/BrownNPC/solod/so/time"
 )
 
 func TestFormat_RFC3339(t *testing.T) {

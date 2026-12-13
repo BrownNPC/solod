@@ -1,13 +1,13 @@
 package fmt_test
 
 import (
-	"solod.dev/so/c"
-	"solod.dev/so/errors"
-	"solod.dev/so/fmt"
-	"solod.dev/so/io"
-	"solod.dev/so/runtime"
-	"solod.dev/so/strings"
-	"solod.dev/so/testing"
+	"github.com/BrownNPC/solod/so/c"
+	"github.com/BrownNPC/solod/so/errors"
+	"github.com/BrownNPC/solod/so/fmt"
+	"github.com/BrownNPC/solod/so/io"
+	"github.com/BrownNPC/solod/so/runtime"
+	"github.com/BrownNPC/solod/so/strings"
+	"github.com/BrownNPC/solod/so/testing"
 )
 
 func TestPrint(t *testing.T) {

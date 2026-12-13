@@ -5,11 +5,11 @@
 package crand_test
 
 import (
-	"solod.dev/so/bytes"
-	"solod.dev/so/crypto/crand"
-	"solod.dev/so/io"
-	"solod.dev/so/mem"
-	"solod.dev/so/testing"
+	"github.com/BrownNPC/solod/so/bytes"
+	"github.com/BrownNPC/solod/so/crypto/crand"
+	"github.com/BrownNPC/solod/so/io"
+	"github.com/BrownNPC/solod/so/mem"
+	"github.com/BrownNPC/solod/so/testing"
 )
 
 // readSize is the number of bytes that a distribution test reads.

@@ -1,8 +1,8 @@
 package crand_bench
 
 import (
-	"solod.dev/so/crypto/crand"
-	"solod.dev/so/testing"
+	"github.com/BrownNPC/solod/so/crypto/crand"
+	"github.com/BrownNPC/solod/so/testing"
 )
 
 //so:volatile

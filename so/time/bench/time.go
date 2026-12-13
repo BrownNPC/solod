@@ -1,8 +1,8 @@
 package time_bench
 
 import (
-	"solod.dev/so/testing"
-	"solod.dev/so/time"
+	"github.com/BrownNPC/solod/so/testing"
+	"github.com/BrownNPC/solod/so/time"
 )
 
 //so:volatile

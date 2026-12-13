@@ -1,10 +1,10 @@
 package slog_test
 
 import (
-	"solod.dev/so/log/slog"
-	"solod.dev/so/math"
-	"solod.dev/so/testing"
-	"solod.dev/so/time"
+	"github.com/BrownNPC/solod/so/log/slog"
+	"github.com/BrownNPC/solod/so/math"
+	"github.com/BrownNPC/solod/so/testing"
+	"github.com/BrownNPC/solod/so/time"
 )
 
 // intVals holds the int64 values of the tests.

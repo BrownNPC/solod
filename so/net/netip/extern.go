@@ -1,6 +1,6 @@
 package netip
 
-import "solod.dev/so/c"
+import "github.com/BrownNPC/solod/so/c"
 
 //so:embed netip.h
 var netip_h string

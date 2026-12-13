@@ -4,7 +4,7 @@
 
 package binary_test
 
-import "solod.dev/so/encoding/binary"
+import "github.com/BrownNPC/solod/so/encoding/binary"
 
 // widths are the value widths in bytes the package converts.
 var widths = [3]int{2, 4, 8}

@@ -5,8 +5,8 @@
 package strconv_test
 
 import (
-	"solod.dev/so/fmt"
-	"solod.dev/so/strconv"
+	"github.com/BrownNPC/solod/so/fmt"
+	"github.com/BrownNPC/solod/so/strconv"
 )
 
 func ExampleAppendBool() {

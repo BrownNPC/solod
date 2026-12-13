@@ -3,7 +3,7 @@ package fmt
 import (
 	"os" // for testing
 
-	"solod.dev/so/io"
+	"github.com/BrownNPC/solod/so/io"
 )
 
 // writeOut writes p to the standard output of the host, and returns the number

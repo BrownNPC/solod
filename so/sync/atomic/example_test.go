@@ -1,9 +1,9 @@
 package atomic_test
 
 import (
-	"solod.dev/so/conc"
-	"solod.dev/so/mem"
-	"solod.dev/so/sync/atomic"
+	"github.com/BrownNPC/solod/so/conc"
+	"github.com/BrownNPC/solod/so/mem"
+	"github.com/BrownNPC/solod/so/sync/atomic"
 )
 
 func bump(arg any) {

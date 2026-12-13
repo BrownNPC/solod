@@ -1,6 +1,6 @@
 package sync
 
-import "solod.dev/so/c"
+import "github.com/BrownNPC/solod/so/c"
 
 //so:include <pthread.h>
 //so:include.c <errno.h>

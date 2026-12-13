@@ -3,7 +3,7 @@ package mem
 import (
 	"unsafe"
 
-	"solod.dev/so/c"
+	"github.com/BrownNPC/solod/so/c"
 )
 
 // Array is a fixed-length collection of equally-sized values stored inline in

@@ -4,7 +4,7 @@
 
 package math
 
-import "solod.dev/so/c"
+import "github.com/BrownNPC/solod/so/c"
 
 // Float32bits returns the IEEE 754 binary representation of f,
 // with the sign bit of f and the result in the same bit position.

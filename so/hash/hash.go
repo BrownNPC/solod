@@ -6,7 +6,7 @@
 // package provides one Algo for each variant.
 package hash
 
-import "solod.dev/so/c"
+import "github.com/BrownNPC/solod/so/c"
 
 // Buffer sizes covering every digest in the library.
 const (

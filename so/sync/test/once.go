@@ -1,9 +1,9 @@
 package sync_test
 
 import (
-	"solod.dev/so/conc"
-	"solod.dev/so/sync"
-	"solod.dev/so/testing"
+	"github.com/BrownNPC/solod/so/conc"
+	"github.com/BrownNPC/solod/so/sync"
+	"github.com/BrownNPC/solod/so/testing"
 )
 
 // onceVal is set by onceInit; onceRuns counts how many times onceInit ran.

@@ -1,9 +1,9 @@
 package strconv_bench
 
 import (
-	"solod.dev/so/fmt"
-	"solod.dev/so/strconv"
-	"solod.dev/so/testing"
+	"github.com/BrownNPC/solod/so/fmt"
+	"github.com/BrownNPC/solod/so/strconv"
+	"github.com/BrownNPC/solod/so/testing"
 )
 
 //so:volatile

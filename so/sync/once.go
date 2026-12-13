@@ -1,6 +1,6 @@
 package sync
 
-import "solod.dev/so/sync/atomic"
+import "github.com/BrownNPC/solod/so/sync/atomic"
 
 // Once runs a function exactly once, even when Do
 // is called concurrently from multiple threads.

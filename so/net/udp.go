@@ -1,9 +1,9 @@
 package net
 
 import (
-	"solod.dev/so/c"
-	"solod.dev/so/net/netip"
-	"solod.dev/so/time"
+	"github.com/BrownNPC/solod/so/c"
+	"github.com/BrownNPC/solod/so/net/netip"
+	"github.com/BrownNPC/solod/so/time"
 )
 
 // UDPAddr represents the address of a UDP endpoint.

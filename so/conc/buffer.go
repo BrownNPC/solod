@@ -1,10 +1,10 @@
 package conc
 
 import (
-	"solod.dev/so/c"
-	"solod.dev/so/mem"
-	"solod.dev/so/sync"
-	"solod.dev/so/time"
+	"github.com/BrownNPC/solod/so/c"
+	"github.com/BrownNPC/solod/so/mem"
+	"github.com/BrownNPC/solod/so/sync"
+	"github.com/BrownNPC/solod/so/time"
 )
 
 // Status reports the outcome of a timed channel operation.

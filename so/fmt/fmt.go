@@ -60,8 +60,8 @@ package fmt
 import (
 	"fmt" // for testing
 
-	"solod.dev/so/errors"
-	"solod.dev/so/io"
+	"github.com/BrownNPC/solod/so/errors"
+	"github.com/BrownNPC/solod/so/io"
 )
 
 //so:embed fmt.h

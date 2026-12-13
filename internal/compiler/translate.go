@@ -10,7 +10,7 @@ import (
 
 	"golang.org/x/tools/go/packages"
 
-	"solod.dev/internal/clang"
+	"github.com/BrownNPC/solod/internal/clang"
 )
 
 // Options holds the options for the compiler pipeline.
@@ -167,7 +167,7 @@ func checkPkgNames(pkgs []*packages.Package) error {
 
 // packageOutDir returns the output directory for a package.
 // Entry package goes to outDir directly.
-// Other packages strip their module prefix (e.g. solod.dev/math -> math).
+// Other packages strip their module prefix (e.g. github.com/BrownNPC/solod/math -> math).
 func packageOutDir(pkg, entry *packages.Package, outDir string) string {
 	if pkg.PkgPath == entry.PkgPath {
 		return outDir
@@ -178,12 +178,12 @@ func packageOutDir(pkg, entry *packages.Package, outDir string) string {
 
 // isOSPackage reports whether pkg is the Solod os package.
 func isOSPackage(pkg *packages.Package) bool {
-	return pkg.PkgPath == "solod.dev/so/os"
+	return pkg.PkgPath == "github.com/BrownNPC/solod/so/os"
 }
 
 // isStdlib reports whether pkg is a Solod standard library package.
 func isStdlib(pkg *packages.Package) bool {
-	const stdlibPrefix = "solod.dev/so/"
+	const stdlibPrefix = "github.com/BrownNPC/solod/so/"
 	return strings.HasPrefix(pkg.PkgPath, stdlibPrefix)
 }
 

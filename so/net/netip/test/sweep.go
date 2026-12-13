@@ -5,10 +5,10 @@
 package netip_test
 
 import (
-	"solod.dev/so/encoding/binary"
-	"solod.dev/so/net/netip"
-	"solod.dev/so/strconv"
-	"solod.dev/so/testing"
+	"github.com/BrownNPC/solod/so/encoding/binary"
+	"github.com/BrownNPC/solod/so/net/netip"
+	"github.com/BrownNPC/solod/so/strconv"
+	"github.com/BrownNPC/solod/so/testing"
 )
 
 // addr4From returns the IPv4 address of v.

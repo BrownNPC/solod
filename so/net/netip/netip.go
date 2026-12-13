@@ -8,7 +8,7 @@
 // prefix).
 package netip
 
-import "solod.dev/so/errors"
+import "github.com/BrownNPC/solod/so/errors"
 
 var ErrIP = errors.New("netip: invalid IP address")
 var ErrIPv4 = errors.New("netip: invalid IPv4 address")

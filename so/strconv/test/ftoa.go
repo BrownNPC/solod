@@ -1,9 +1,9 @@
 package strconv_test
 
 import (
-	"solod.dev/so/math"
-	"solod.dev/so/strconv"
-	"solod.dev/so/testing"
+	"github.com/BrownNPC/solod/so/math"
+	"github.com/BrownNPC/solod/so/strconv"
+	"github.com/BrownNPC/solod/so/testing"
 )
 
 // An ftoaCase is a test case of FormatFloat and AppendFloat.

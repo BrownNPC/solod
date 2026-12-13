@@ -5,8 +5,8 @@
 package strings
 
 import (
-	"solod.dev/so/unicode"
-	"solod.dev/so/unicode/utf8"
+	"github.com/BrownNPC/solod/so/unicode"
+	"github.com/BrownNPC/solod/so/unicode/utf8"
 )
 
 // Trim returns a slice of the string s with all leading and

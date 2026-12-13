@@ -24,8 +24,8 @@
 package rand
 
 import (
-	"solod.dev/so/math/bits"
-	"solod.dev/so/runtime"
+	"github.com/BrownNPC/solod/so/math/bits"
+	"github.com/BrownNPC/solod/so/runtime"
 )
 
 // A Source is a source of uniformly-distributed

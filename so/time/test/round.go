@@ -5,10 +5,10 @@
 package time_test
 
 import (
-	"solod.dev/so/math/bits"
-	"solod.dev/so/math/rand"
-	"solod.dev/so/testing"
-	"solod.dev/so/time"
+	"github.com/BrownNPC/solod/so/math/bits"
+	"github.com/BrownNPC/solod/so/math/rand"
+	"github.com/BrownNPC/solod/so/testing"
+	"github.com/BrownNPC/solod/so/time"
 )
 
 // unixToZero is the number of seconds from the zero time (January 1, year 1)

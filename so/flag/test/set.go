@@ -5,9 +5,9 @@
 package flag_test
 
 import (
-	"solod.dev/so/flag"
-	"solod.dev/so/strconv"
-	"solod.dev/so/testing"
+	"github.com/BrownNPC/solod/so/flag"
+	"github.com/BrownNPC/solod/so/strconv"
+	"github.com/BrownNPC/solod/so/testing"
 )
 
 func TestSet(t *testing.T) {

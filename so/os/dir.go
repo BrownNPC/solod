@@ -3,10 +3,10 @@ package os
 import (
 	"unsafe"
 
-	"solod.dev/so/c"
-	"solod.dev/so/mem"
-	"solod.dev/so/slices"
-	"solod.dev/so/strings"
+	"github.com/BrownNPC/solod/so/c"
+	"github.com/BrownNPC/solod/so/mem"
+	"github.com/BrownNPC/solod/so/slices"
+	"github.com/BrownNPC/solod/so/strings"
 )
 
 // ReadDir reads the named directory, returning

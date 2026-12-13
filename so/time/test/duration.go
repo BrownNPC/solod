@@ -5,8 +5,8 @@
 package time_test
 
 import (
-	"solod.dev/so/testing"
-	"solod.dev/so/time"
+	"github.com/BrownNPC/solod/so/testing"
+	"github.com/BrownNPC/solod/so/time"
 )
 
 // A durationCase is a duration and its string form. neg holds the string form

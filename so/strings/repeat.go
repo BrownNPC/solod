@@ -5,8 +5,8 @@
 package strings
 
 import (
-	"solod.dev/so/math/bits"
-	"solod.dev/so/mem"
+	"github.com/BrownNPC/solod/so/math/bits"
+	"github.com/BrownNPC/solod/so/mem"
 )
 
 // maxInt is the maximum value of an int.

@@ -5,9 +5,9 @@
 package cmp_test
 
 import (
-	"solod.dev/so/cmp"
-	"solod.dev/so/fmt"
-	"solod.dev/so/math"
+	"github.com/BrownNPC/solod/so/cmp"
+	"github.com/BrownNPC/solod/so/fmt"
+	"github.com/BrownNPC/solod/so/math"
 )
 
 func ExampleLess() {

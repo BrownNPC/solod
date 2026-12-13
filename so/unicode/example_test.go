@@ -5,8 +5,8 @@
 package unicode_test
 
 import (
-	"solod.dev/so/fmt"
-	"solod.dev/so/unicode"
+	"github.com/BrownNPC/solod/so/fmt"
+	"github.com/BrownNPC/solod/so/unicode"
 )
 
 // Functions starting with "Is" can be used to inspect which table of range a

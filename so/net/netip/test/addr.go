@@ -5,10 +5,10 @@
 package netip_test
 
 import (
-	"solod.dev/so/bytes"
-	"solod.dev/so/net/netip"
-	"solod.dev/so/slices"
-	"solod.dev/so/testing"
+	"github.com/BrownNPC/solod/so/bytes"
+	"github.com/BrownNPC/solod/so/net/netip"
+	"github.com/BrownNPC/solod/so/slices"
+	"github.com/BrownNPC/solod/so/testing"
 )
 
 // The error a bad address text must give.

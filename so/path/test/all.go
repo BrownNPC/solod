@@ -4,7 +4,7 @@
 
 package path_test
 
-import "solod.dev/so/unicode/utf8"
+import "github.com/BrownNPC/solod/so/unicode/utf8"
 
 // maxElem is the number of elements of the longest path of a test.
 const maxElem = 32

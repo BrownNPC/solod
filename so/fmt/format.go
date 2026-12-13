@@ -11,8 +11,8 @@
 package fmt
 
 import (
-	"solod.dev/so/strconv"
-	"solod.dev/so/unicode/utf8"
+	"github.com/BrownNPC/solod/so/strconv"
+	"github.com/BrownNPC/solod/so/unicode/utf8"
 )
 
 const (

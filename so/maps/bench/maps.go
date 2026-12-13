@@ -1,11 +1,11 @@
 package maps_bench
 
 import (
-	"solod.dev/so/fmt"
-	"solod.dev/so/maps"
-	"solod.dev/so/mem"
-	"solod.dev/so/strings"
-	"solod.dev/so/testing"
+	"github.com/BrownNPC/solod/so/fmt"
+	"github.com/BrownNPC/solod/so/maps"
+	"github.com/BrownNPC/solod/so/mem"
+	"github.com/BrownNPC/solod/so/strings"
+	"github.com/BrownNPC/solod/so/testing"
 )
 
 //so:volatile

@@ -9,10 +9,10 @@
 package hex
 
 import (
-	"solod.dev/so/errors"
-	"solod.dev/so/io"
-	"solod.dev/so/mem"
-	"solod.dev/so/strings"
+	"github.com/BrownNPC/solod/so/errors"
+	"github.com/BrownNPC/solod/so/io"
+	"github.com/BrownNPC/solod/so/mem"
+	"github.com/BrownNPC/solod/so/strings"
 )
 
 const (

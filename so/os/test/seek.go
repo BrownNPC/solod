@@ -1,10 +1,10 @@
 package os_test
 
 import (
-	"solod.dev/so/io"
-	"solod.dev/so/mem"
-	"solod.dev/so/os"
-	"solod.dev/so/testing"
+	"github.com/BrownNPC/solod/so/io"
+	"github.com/BrownNPC/solod/so/mem"
+	"github.com/BrownNPC/solod/so/os"
+	"github.com/BrownNPC/solod/so/testing"
 )
 
 func TestSeek(t *testing.T) {

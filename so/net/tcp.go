@@ -1,10 +1,10 @@
 package net
 
 import (
-	"solod.dev/so/c"
-	"solod.dev/so/io"
-	"solod.dev/so/net/netip"
-	"solod.dev/so/time"
+	"github.com/BrownNPC/solod/so/c"
+	"github.com/BrownNPC/solod/so/io"
+	"github.com/BrownNPC/solod/so/net/netip"
+	"github.com/BrownNPC/solod/so/time"
 )
 
 // listenBacklog is the default connection backlog for listeners.

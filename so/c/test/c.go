@@ -1,8 +1,8 @@
 package c_test
 
 import (
-	"solod.dev/so/c"
-	"solod.dev/so/testing"
+	"github.com/BrownNPC/solod/so/c"
+	"github.com/BrownNPC/solod/so/testing"
 )
 
 //so:embed testc.h

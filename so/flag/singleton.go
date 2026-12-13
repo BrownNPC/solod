@@ -5,7 +5,7 @@
 package flag
 
 import (
-	"solod.dev/so/os"
+	"github.com/BrownNPC/solod/so/os"
 )
 
 // CommandLine is the default set of command-line flags, parsed from [os.Args].

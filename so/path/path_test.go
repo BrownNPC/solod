@@ -8,7 +8,7 @@ import (
 	gopath "path"
 	"testing"
 
-	"solod.dev/so/mem"
+	"github.com/BrownNPC/solod/so/mem"
 )
 
 // The paths of the fuzz corpus. They hold every element shape: a name, a dot

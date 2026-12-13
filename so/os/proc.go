@@ -3,7 +3,7 @@ package os
 import (
 	"unsafe"
 
-	"solod.dev/so/c"
+	"github.com/BrownNPC/solod/so/c"
 )
 
 // Args holds the command-line arguments, starting with the program name.

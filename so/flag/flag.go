@@ -74,11 +74,11 @@ Based on the [flag] package.
 package flag
 
 import (
-	"solod.dev/so/errors"
-	"solod.dev/so/fmt"
-	"solod.dev/so/io"
-	"solod.dev/so/os"
-	"solod.dev/so/strings"
+	"github.com/BrownNPC/solod/so/errors"
+	"github.com/BrownNPC/solod/so/fmt"
+	"github.com/BrownNPC/solod/so/io"
+	"github.com/BrownNPC/solod/so/os"
+	"github.com/BrownNPC/solod/so/strings"
 )
 
 const MaxFlags = 64

@@ -5,9 +5,9 @@
 package path_test
 
 import (
-	"solod.dev/so/mem"
-	"solod.dev/so/path"
-	"solod.dev/so/testing"
+	"github.com/BrownNPC/solod/so/mem"
+	"github.com/BrownNPC/solod/so/path"
+	"github.com/BrownNPC/solod/so/testing"
 )
 
 // arenaSize is the size of the sweep allocator. It holds the allocations of

@@ -4,7 +4,7 @@
 
 package strconv
 
-import "solod.dev/so/c"
+import "github.com/BrownNPC/solod/so/c"
 
 // Implementations to avoid importing other dependencies.
 

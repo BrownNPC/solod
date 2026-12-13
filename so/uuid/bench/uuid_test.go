@@ -3,7 +3,7 @@ package uuid_bench
 import (
 	"testing"
 
-	"solod.dev/so/uuid"
+	"github.com/BrownNPC/solod/so/uuid"
 )
 
 func BenchmarkNewV4_Go(b *testing.B) {

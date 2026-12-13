@@ -5,9 +5,9 @@
 package bufio_test
 
 import (
-	"solod.dev/so/bufio"
-	"solod.dev/so/errors"
-	"solod.dev/so/io"
+	"github.com/BrownNPC/solod/so/bufio"
+	"github.com/BrownNPC/solod/so/errors"
+	"github.com/BrownNPC/solod/so/io"
 )
 
 // minReadBufferSize is the smallest buffer of a Reader.

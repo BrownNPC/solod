@@ -1,6 +1,6 @@
 package net
 
-import "solod.dev/so/errors"
+import "github.com/BrownNPC/solod/so/errors"
 
 // Errors that can be returned by functions in this package.
 var (

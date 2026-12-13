@@ -11,7 +11,7 @@ import (
 	"math"
 	"testing"
 
-	"solod.dev/so/io"
+	"github.com/BrownNPC/solod/so/io"
 )
 
 // mustPanic runs f and reports whether it panics with the expected message.

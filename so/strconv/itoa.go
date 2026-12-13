@@ -4,7 +4,7 @@
 
 package strconv
 
-import "solod.dev/so/math/bits"
+import "github.com/BrownNPC/solod/so/math/bits"
 
 // Maximum length of an integer string in various bases, for 64-bit integers.
 const (

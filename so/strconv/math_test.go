@@ -7,7 +7,7 @@ package strconv
 import (
 	"testing"
 
-	"solod.dev/so/math"
+	"github.com/BrownNPC/solod/so/math"
 )
 
 var pow10Tests = []struct {

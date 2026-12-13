@@ -6,9 +6,9 @@ package os
 import (
 	"unsafe"
 
-	"solod.dev/so/c"
-	"solod.dev/so/errors"
-	"solod.dev/so/time"
+	"github.com/BrownNPC/solod/so/c"
+	"github.com/BrownNPC/solod/so/errors"
+	"github.com/BrownNPC/solod/so/time"
 )
 
 // MaxPathLen is the maximum length of a path.

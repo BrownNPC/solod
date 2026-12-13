@@ -31,9 +31,9 @@
 package slog
 
 import (
-	"solod.dev/so/os"
-	"solod.dev/so/sync"
-	"solod.dev/so/time"
+	"github.com/BrownNPC/solod/so/os"
+	"github.com/BrownNPC/solod/so/sync"
+	"github.com/BrownNPC/solod/so/time"
 )
 
 // A Logger records structured information about each call to its

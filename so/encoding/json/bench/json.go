@@ -1,10 +1,10 @@
 package json_bench
 
 import (
-	"solod.dev/so/encoding/json"
-	"solod.dev/so/mem"
-	"solod.dev/so/strings"
-	"solod.dev/so/testing"
+	"github.com/BrownNPC/solod/so/encoding/json"
+	"github.com/BrownNPC/solod/so/mem"
+	"github.com/BrownNPC/solod/so/strings"
+	"github.com/BrownNPC/solod/so/testing"
 )
 
 //so:volatile

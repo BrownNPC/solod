@@ -1,6 +1,6 @@
 package conc_test
 
-import "solod.dev/so/sync"
+import "github.com/BrownNPC/solod/so/sync"
 
 // latch is a one-shot signal between threads. One thread calls [latch.Done],
 // another blocks in [latch.Wait] until it does. A detached thread needs it to

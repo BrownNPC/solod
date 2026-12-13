@@ -7,9 +7,9 @@ package strings_test
 import (
 	"unsafe"
 
-	"solod.dev/so/strings"
-	"solod.dev/so/testing"
-	"solod.dev/so/unicode/utf8"
+	"github.com/BrownNPC/solod/so/strings"
+	"github.com/BrownNPC/solod/so/testing"
+	"github.com/BrownNPC/solod/so/unicode/utf8"
 )
 
 // checkBuilder reports whether the builder holds want. Len must give the length

@@ -1,6 +1,6 @@
 package time
 
-import "solod.dev/so/errors"
+import "github.com/BrownNPC/solod/so/errors"
 
 // ErrParse is returned by Parse when the input cannot be parsed.
 var ErrParse = errors.New("time: cannot parse")

@@ -1,6 +1,6 @@
 package conc
 
-import "solod.dev/so/c"
+import "github.com/BrownNPC/solod/so/c"
 
 //so:include <pthread.h>
 //so:link pthread

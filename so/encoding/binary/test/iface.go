@@ -5,9 +5,9 @@
 package binary_test
 
 import (
-	"solod.dev/so/bytes"
-	"solod.dev/so/encoding/binary"
-	"solod.dev/so/testing"
+	"github.com/BrownNPC/solod/so/bytes"
+	"github.com/BrownNPC/solod/so/encoding/binary"
+	"github.com/BrownNPC/solod/so/testing"
 )
 
 func TestByteOrder(t *testing.T) {

@@ -1,6 +1,6 @@
 package os
 
-import "solod.dev/so/c"
+import "github.com/BrownNPC/solod/so/c"
 
 // Getenv retrieves the value of the environment variable named by the key.
 // It returns the value, which will be empty if the variable is not present.

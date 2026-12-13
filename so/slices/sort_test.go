@@ -7,8 +7,8 @@ package slices_test
 import (
 	"testing"
 
-	"solod.dev/so/c"
-	. "solod.dev/so/slices"
+	"github.com/BrownNPC/solod/so/c"
+	. "github.com/BrownNPC/solod/so/slices"
 )
 
 func TestMinMaxPanics(t *testing.T) {

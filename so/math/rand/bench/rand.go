@@ -1,8 +1,8 @@
 package rand_bench
 
 import (
-	"solod.dev/so/math/rand"
-	"solod.dev/so/testing"
+	"github.com/BrownNPC/solod/so/math/rand"
+	"github.com/BrownNPC/solod/so/testing"
 )
 
 //so:volatile

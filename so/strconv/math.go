@@ -4,7 +4,7 @@
 
 package strconv
 
-import "solod.dev/so/math/bits"
+import "github.com/BrownNPC/solod/so/math/bits"
 
 // A uint128 is a 128-bit uint.
 //

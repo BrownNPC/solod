@@ -5,11 +5,11 @@
 package strings_test
 
 import (
-	"solod.dev/so/io"
-	"solod.dev/so/mem"
-	"solod.dev/so/strings"
-	"solod.dev/so/testing"
-	"solod.dev/so/unicode/utf8"
+	"github.com/BrownNPC/solod/so/io"
+	"github.com/BrownNPC/solod/so/mem"
+	"github.com/BrownNPC/solod/so/strings"
+	"github.com/BrownNPC/solod/so/testing"
+	"github.com/BrownNPC/solod/so/unicode/utf8"
 )
 
 func TestReaderReadAll(t *testing.T) {

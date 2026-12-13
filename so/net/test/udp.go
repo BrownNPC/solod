@@ -1,10 +1,10 @@
 package net_test
 
 import (
-	"solod.dev/so/net"
-	"solod.dev/so/net/netip"
-	"solod.dev/so/testing"
-	"solod.dev/so/time"
+	"github.com/BrownNPC/solod/so/net"
+	"github.com/BrownNPC/solod/so/net/netip"
+	"github.com/BrownNPC/solod/so/testing"
+	"github.com/BrownNPC/solod/so/time"
 )
 
 // The ResolveUDPAddr cases that need no name resolution. They mirror

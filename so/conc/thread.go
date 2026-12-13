@@ -1,6 +1,6 @@
 package conc
 
-import "solod.dev/so/c"
+import "github.com/BrownNPC/solod/so/c"
 
 // Thread is a handle to a running OS thread.
 // Start a thread with [Go], then wait for completion with [Thread.Wait],

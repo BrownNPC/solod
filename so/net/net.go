@@ -28,7 +28,7 @@
 package net
 
 import (
-	"solod.dev/so/bytealg"
+	"github.com/BrownNPC/solod/so/bytealg"
 )
 
 // HostPort holds the host and port parts of an address.

@@ -1,10 +1,10 @@
 package maps_test
 
 import (
-	"solod.dev/so/maps"
-	"solod.dev/so/math"
-	"solod.dev/so/slices"
-	"solod.dev/so/testing"
+	"github.com/BrownNPC/solod/so/maps"
+	"github.com/BrownNPC/solod/so/math"
+	"github.com/BrownNPC/solod/so/slices"
+	"github.com/BrownNPC/solod/so/testing"
 )
 
 // The map hashes a non-string key over its own bytes, so the key size

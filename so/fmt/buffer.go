@@ -5,8 +5,8 @@
 package fmt
 
 import (
-	"solod.dev/so/io"
-	"solod.dev/so/unicode/utf8"
+	"github.com/BrownNPC/solod/so/io"
+	"github.com/BrownNPC/solod/so/unicode/utf8"
 )
 
 // bufSize is the size of the scratch space of a buffer.

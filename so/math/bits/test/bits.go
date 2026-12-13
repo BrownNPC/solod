@@ -1,8 +1,8 @@
 package bits_test
 
 import (
-	"solod.dev/so/math/bits"
-	"solod.dev/so/testing"
+	"github.com/BrownNPC/solod/so/math/bits"
+	"github.com/BrownNPC/solod/so/testing"
 )
 
 const (

@@ -9,9 +9,9 @@ import (
 	stdstrings "strings"
 	"testing"
 
-	"solod.dev/so/mem"
-	"solod.dev/so/strings"
-	"solod.dev/so/unicode/utf8"
+	"github.com/BrownNPC/solod/so/mem"
+	"github.com/BrownNPC/solod/so/strings"
+	"github.com/BrownNPC/solod/so/unicode/utf8"
 )
 
 // loopAtEOFSplit gives an empty token at the end of the input forever.

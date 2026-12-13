@@ -3,7 +3,7 @@ package maps
 import (
 	"unsafe"
 
-	"solod.dev/so/c"
+	"github.com/BrownNPC/solod/so/c"
 )
 
 // Iter is an iterator over a Map's key-value pairs.

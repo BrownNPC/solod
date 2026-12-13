@@ -3,9 +3,9 @@ package bytes_test
 import (
 	"os"
 
-	"solod.dev/so/bytes"
-	"solod.dev/so/fmt"
-	"solod.dev/so/unicode"
+	"github.com/BrownNPC/solod/so/bytes"
+	"github.com/BrownNPC/solod/so/fmt"
+	"github.com/BrownNPC/solod/so/unicode"
 )
 
 func ExampleBuffer() {

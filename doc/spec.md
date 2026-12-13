@@ -1075,7 +1075,7 @@ typedef struct {
 Use `errors.New` to create sentinel errors at the package level:
 
 ```go
-import "solod.dev/so/errors"
+import "github.com/BrownNPC/solod/so/errors"
 
 var ErrOutOfTea = errors.New("no more tea available")
 ```

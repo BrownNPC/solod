@@ -5,9 +5,9 @@
 package hex_test
 
 import (
-	"solod.dev/so/encoding/hex"
-	"solod.dev/so/mem"
-	"solod.dev/so/testing"
+	"github.com/BrownNPC/solod/so/encoding/hex"
+	"github.com/BrownNPC/solod/so/mem"
+	"github.com/BrownNPC/solod/so/testing"
 )
 
 func TestEncodedLen(t *testing.T) {

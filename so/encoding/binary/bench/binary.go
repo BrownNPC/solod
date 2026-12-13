@@ -1,8 +1,8 @@
 package binary_bench
 
 import (
-	"solod.dev/so/encoding/binary"
-	"solod.dev/so/testing"
+	"github.com/BrownNPC/solod/so/encoding/binary"
+	"github.com/BrownNPC/solod/so/testing"
 )
 
 type Sink struct {

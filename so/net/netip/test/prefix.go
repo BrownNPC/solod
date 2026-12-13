@@ -5,9 +5,9 @@
 package netip_test
 
 import (
-	"solod.dev/so/net/netip"
-	"solod.dev/so/slices"
-	"solod.dev/so/testing"
+	"github.com/BrownNPC/solod/so/net/netip"
+	"github.com/BrownNPC/solod/so/slices"
+	"github.com/BrownNPC/solod/so/testing"
 )
 
 // A prefixCase is one ParsePrefix case with a valid prefix.

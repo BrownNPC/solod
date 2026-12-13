@@ -1,10 +1,10 @@
 package hex_bench
 
 import (
-	"solod.dev/so/bytes"
-	"solod.dev/so/encoding/hex"
-	"solod.dev/so/slices"
-	"solod.dev/so/testing"
+	"github.com/BrownNPC/solod/so/bytes"
+	"github.com/BrownNPC/solod/so/encoding/hex"
+	"github.com/BrownNPC/solod/so/slices"
+	"github.com/BrownNPC/solod/so/testing"
 )
 
 //so:volatile

@@ -5,8 +5,8 @@
 package strings
 
 import (
-	"solod.dev/so/io"
-	"solod.dev/so/unicode/utf8"
+	"github.com/BrownNPC/solod/so/io"
+	"github.com/BrownNPC/solod/so/unicode/utf8"
 )
 
 // A Reader implements the [io.Reader], [io.ReaderAt], [io.ByteReader], [io.ByteScanner],

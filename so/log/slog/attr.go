@@ -1,6 +1,6 @@
 package slog
 
-import "solod.dev/so/time"
+import "github.com/BrownNPC/solod/so/time"
 
 // Kind represents the type of a Value.
 type Kind int

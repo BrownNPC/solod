@@ -4,8 +4,8 @@ package maps
 import (
 	"unsafe"
 
-	"solod.dev/so/c"
-	"solod.dev/so/mem"
+	"github.com/BrownNPC/solod/so/c"
+	"github.com/BrownNPC/solod/so/mem"
 )
 
 //so:embed maps.h

@@ -1,9 +1,9 @@
 package math_test
 
 import (
-	"solod.dev/so/math"
-	"solod.dev/so/runtime"
-	"solod.dev/so/testing"
+	"github.com/BrownNPC/solod/so/math"
+	"github.com/BrownNPC/solod/so/runtime"
+	"github.com/BrownNPC/solod/so/testing"
 )
 
 func TestAbs(t *testing.T) {

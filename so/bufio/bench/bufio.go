@@ -1,11 +1,11 @@
 package bufio_bench
 
 import (
-	"solod.dev/so/bufio"
-	"solod.dev/so/bytes"
-	"solod.dev/so/slices"
-	"solod.dev/so/strings"
-	"solod.dev/so/testing"
+	"github.com/BrownNPC/solod/so/bufio"
+	"github.com/BrownNPC/solod/so/bytes"
+	"github.com/BrownNPC/solod/so/slices"
+	"github.com/BrownNPC/solod/so/strings"
+	"github.com/BrownNPC/solod/so/testing"
 )
 
 //so:volatile

@@ -17,7 +17,7 @@ package strconv
 // Additional testing (on over several million test strings) is done by
 // https://github.com/nigeltao/parse-number-fxx-test-data/blob/5280dcfccf6d0b02a65ae282dad0b6d9de50e039/script/test-go-strconv.go
 
-import "solod.dev/so/math/bits"
+import "github.com/BrownNPC/solod/so/math/bits"
 
 func eiselLemire64(man uint64, exp10 int, neg bool) (float64, bool) {
 	// The terse comments in this function body refer to sections of the

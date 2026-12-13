@@ -1,6 +1,6 @@
 # Testing
 
-Solod programs are tested with the `so test` command and the [so/testing](https://pkg.go.dev/solod.dev/so/testing) package. The model mirrors Go's `testing`, but stays deliberately small: no subtests and no parallelism.
+Solod programs are tested with the `so test` command and the [so/testing](https://pkg.go.dev/github.com/BrownNPC/solod/so/testing) package. The model mirrors Go's `testing`, but stays deliberately small: no subtests and no parallelism.
 
 ## Layout
 
@@ -30,8 +30,8 @@ A test is a function named `TestXxx` taking a single `*testing.T`:
 package bytes_test
 
 import (
-	"solod.dev/so/bytes"
-	"solod.dev/so/testing"
+	"github.com/BrownNPC/solod/so/bytes"
+	"github.com/BrownNPC/solod/so/testing"
 )
 
 func TestEqual(t *testing.T) {
@@ -210,8 +210,8 @@ cleanup after it are not timed:
 package bytes_bench
 
 import (
-	"solod.dev/so/bytes"
-	"solod.dev/so/testing"
+	"github.com/BrownNPC/solod/so/bytes"
+	"github.com/BrownNPC/solod/so/testing"
 )
 
 func BenchmarkEqual(b *testing.B) {

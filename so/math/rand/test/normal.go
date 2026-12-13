@@ -1,10 +1,10 @@
 package rand_test
 
 import (
-	"solod.dev/so/math"
-	"solod.dev/so/math/rand"
-	"solod.dev/so/runtime"
-	"solod.dev/so/testing"
+	"github.com/BrownNPC/solod/so/math"
+	"github.com/BrownNPC/solod/so/math/rand"
+	"github.com/BrownNPC/solod/so/runtime"
+	"github.com/BrownNPC/solod/so/testing"
 )
 
 // normDraws is the number of values that a distribution test takes.

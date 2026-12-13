@@ -7,9 +7,9 @@ package hex_test
 import (
 	"os"
 
-	"solod.dev/so/encoding/hex"
-	"solod.dev/so/fmt"
-	"solod.dev/so/mem"
+	"github.com/BrownNPC/solod/so/encoding/hex"
+	"github.com/BrownNPC/solod/so/fmt"
+	"github.com/BrownNPC/solod/so/mem"
 )
 
 func ExampleEncode() {

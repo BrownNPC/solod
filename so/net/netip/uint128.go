@@ -4,7 +4,7 @@
 
 package netip
 
-import "solod.dev/so/math/bits"
+import "github.com/BrownNPC/solod/so/math/bits"
 
 // uint128 represents a uint128 using two uint64s.
 //

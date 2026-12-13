@@ -4,7 +4,7 @@ package math
 import (
 	"math" // for testing
 
-	"solod.dev/so/c"
+	"github.com/BrownNPC/solod/so/c"
 )
 
 //so:embed math.c

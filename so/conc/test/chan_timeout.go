@@ -1,9 +1,9 @@
 package conc_test
 
 import (
-	"solod.dev/so/conc"
-	"solod.dev/so/testing"
-	"solod.dev/so/time"
+	"github.com/BrownNPC/solod/so/conc"
+	"github.com/BrownNPC/solod/so/testing"
+	"github.com/BrownNPC/solod/so/time"
 )
 
 func TestChan_TimeoutBuffered(t *testing.T) {

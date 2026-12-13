@@ -5,10 +5,10 @@
 package hex_test
 
 import (
-	"solod.dev/so/encoding/hex"
-	"solod.dev/so/errors"
-	"solod.dev/so/io"
-	"solod.dev/so/strings"
+	"github.com/BrownNPC/solod/so/encoding/hex"
+	"github.com/BrownNPC/solod/so/errors"
+	"github.com/BrownNPC/solod/so/io"
+	"github.com/BrownNPC/solod/so/strings"
 )
 
 // The error codes of the tables.

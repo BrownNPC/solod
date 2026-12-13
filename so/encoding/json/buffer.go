@@ -1,8 +1,8 @@
 package json
 
 import (
-	"solod.dev/so/io"
-	"solod.dev/so/mem"
+	"github.com/BrownNPC/solod/so/io"
+	"github.com/BrownNPC/solod/so/mem"
 )
 
 const (

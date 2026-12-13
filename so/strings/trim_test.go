@@ -9,7 +9,7 @@ import (
 	"testing"
 	stdunicode "unicode"
 
-	"solod.dev/so/unicode"
+	"github.com/BrownNPC/solod/so/unicode"
 )
 
 func FuzzTrim(f *testing.F) {

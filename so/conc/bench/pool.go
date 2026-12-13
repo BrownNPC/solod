@@ -1,10 +1,10 @@
 package conc_bench
 
 import (
-	"solod.dev/so/conc"
-	"solod.dev/so/mem"
-	"solod.dev/so/testing"
-	"solod.dev/so/time"
+	"github.com/BrownNPC/solod/so/conc"
+	"github.com/BrownNPC/solod/so/mem"
+	"github.com/BrownNPC/solod/so/testing"
+	"github.com/BrownNPC/solod/so/time"
 )
 
 // numWorkers is the number of worker threads in the benchmarked pool.

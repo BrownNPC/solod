@@ -1,9 +1,9 @@
 package conc_test
 
 import (
-	"solod.dev/so/c"
-	"solod.dev/so/conc"
-	"solod.dev/so/testing"
+	"github.com/BrownNPC/solod/so/c"
+	"github.com/BrownNPC/solod/so/conc"
+	"github.com/BrownNPC/solod/so/testing"
 )
 
 func TestBuffer_SendRecv(t *testing.T) {

@@ -3,7 +3,7 @@ package os
 import (
 	"unsafe"
 
-	"solod.dev/so/c"
+	"github.com/BrownNPC/solod/so/c"
 )
 
 // CreateTemp creates a new temporary file in the directory dir,

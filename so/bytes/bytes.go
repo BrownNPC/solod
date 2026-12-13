@@ -11,11 +11,11 @@
 package bytes
 
 import (
-	"solod.dev/so/bytealg"
-	"solod.dev/so/math/bits"
-	"solod.dev/so/mem"
-	"solod.dev/so/slices"
-	"solod.dev/so/unicode/utf8"
+	"github.com/BrownNPC/solod/so/bytealg"
+	"github.com/BrownNPC/solod/so/math/bits"
+	"github.com/BrownNPC/solod/so/mem"
+	"github.com/BrownNPC/solod/so/slices"
+	"github.com/BrownNPC/solod/so/unicode/utf8"
 )
 
 // Clone returns a copy of b[:len(b)].

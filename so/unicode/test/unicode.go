@@ -1,8 +1,8 @@
 package unicode_test
 
 import (
-	"solod.dev/so/testing"
-	"solod.dev/so/unicode"
+	"github.com/BrownNPC/solod/so/testing"
+	"github.com/BrownNPC/solod/so/unicode"
 )
 
 var upperTest = [...]rune{

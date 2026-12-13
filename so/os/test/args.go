@@ -1,8 +1,8 @@
 package os_test
 
 import (
-	"solod.dev/so/os"
-	"solod.dev/so/testing"
+	"github.com/BrownNPC/solod/so/os"
+	"github.com/BrownNPC/solod/so/testing"
 )
 
 func TestArgs(t *testing.T) {

@@ -5,7 +5,7 @@
 package rand
 
 import (
-	"solod.dev/so/math"
+	"github.com/BrownNPC/solod/so/math"
 )
 
 /*

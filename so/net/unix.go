@@ -1,9 +1,9 @@
 package net
 
 import (
-	"solod.dev/so/c"
-	"solod.dev/so/io"
-	"solod.dev/so/time"
+	"github.com/BrownNPC/solod/so/c"
+	"github.com/BrownNPC/solod/so/io"
+	"github.com/BrownNPC/solod/so/time"
 )
 
 // UnixAddr represents the address of a Unix domain socket endpoint.

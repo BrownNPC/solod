@@ -1,8 +1,8 @@
 package mem_test
 
 import (
-	"solod.dev/so/mem"
-	"solod.dev/so/testing"
+	"github.com/BrownNPC/solod/so/mem"
+	"github.com/BrownNPC/solod/so/testing"
 )
 
 func TestNoAlloc(t *testing.T) {

@@ -1,6 +1,6 @@
 package main
 
-import . "solod.dev/so/fmt"
+import . "github.com/BrownNPC/solod/so/fmt"
 
 func main() {
 	Println("hi")

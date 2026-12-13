@@ -3,7 +3,7 @@ package unsafe_test
 import (
 	"unsafe"
 
-	"solod.dev/so/testing"
+	"github.com/BrownNPC/solod/so/testing"
 )
 
 type point struct {

@@ -7,10 +7,10 @@ package os_test
 import (
 	"path/filepath"
 
-	"solod.dev/so/errors"
-	"solod.dev/so/fmt"
-	"solod.dev/so/os"
-	"solod.dev/so/time"
+	"github.com/BrownNPC/solod/so/errors"
+	"github.com/BrownNPC/solod/so/fmt"
+	"github.com/BrownNPC/solod/so/os"
+	"github.com/BrownNPC/solod/so/time"
 )
 
 func ExampleOpenFile() {

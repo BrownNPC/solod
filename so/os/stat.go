@@ -1,6 +1,6 @@
 package os
 
-import "solod.dev/so/time"
+import "github.com/BrownNPC/solod/so/time"
 
 // A FileInfo describes a file and is returned by [Stat] and [Lstat].
 type FileInfo struct {

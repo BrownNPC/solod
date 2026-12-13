@@ -5,9 +5,9 @@
 package rand
 
 import (
-	"solod.dev/so/encoding/binary"
-	"solod.dev/so/errors"
-	"solod.dev/so/math/bits"
+	"github.com/BrownNPC/solod/so/encoding/binary"
+	"github.com/BrownNPC/solod/so/errors"
+	"github.com/BrownNPC/solod/so/math/bits"
 )
 
 // https://numpy.org/devdocs/reference/random/upgrading-pcg64.html

@@ -5,9 +5,9 @@
 package netip
 
 import (
-	"solod.dev/so/bytealg"
-	"solod.dev/so/cmp"
-	"solod.dev/so/strconv"
+	"github.com/BrownNPC/solod/so/bytealg"
+	"github.com/BrownNPC/solod/so/cmp"
+	"github.com/BrownNPC/solod/so/strconv"
 )
 
 // Maximum length of a prefix string.

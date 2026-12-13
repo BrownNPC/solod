@@ -1,10 +1,10 @@
 package maps_test
 
 import (
-	"solod.dev/so/maps"
-	"solod.dev/so/math/rand"
-	"solod.dev/so/slices"
-	"solod.dev/so/testing"
+	"github.com/BrownNPC/solod/so/maps"
+	"github.com/BrownNPC/solod/so/math/rand"
+	"github.com/BrownNPC/solod/so/slices"
+	"github.com/BrownNPC/solod/so/testing"
 )
 
 // The random tests run a sequence of random operations against a reference

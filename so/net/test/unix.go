@@ -1,11 +1,11 @@
 package net_test
 
 import (
-	"solod.dev/so/io"
-	"solod.dev/so/net"
-	"solod.dev/so/os"
-	"solod.dev/so/testing"
-	"solod.dev/so/time"
+	"github.com/BrownNPC/solod/so/io"
+	"github.com/BrownNPC/solod/so/net"
+	"github.com/BrownNPC/solod/so/os"
+	"github.com/BrownNPC/solod/so/testing"
+	"github.com/BrownNPC/solod/so/time"
 )
 
 // makeUnixDir creates a temporary directory to hold test socket files, built

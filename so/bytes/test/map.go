@@ -1,11 +1,11 @@
 package bytes_test
 
 import (
-	"solod.dev/so/bytes"
-	"solod.dev/so/mem"
-	"solod.dev/so/testing"
-	"solod.dev/so/unicode"
-	"solod.dev/so/unicode/utf8"
+	"github.com/BrownNPC/solod/so/bytes"
+	"github.com/BrownNPC/solod/so/mem"
+	"github.com/BrownNPC/solod/so/testing"
+	"github.com/BrownNPC/solod/so/unicode"
+	"github.com/BrownNPC/solod/so/unicode/utf8"
 )
 
 // A caseCase is a test case of ToLower and ToUpper.

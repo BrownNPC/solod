@@ -1,8 +1,8 @@
 package netip_bench
 
 import (
-	"solod.dev/so/net/netip"
-	"solod.dev/so/testing"
+	"github.com/BrownNPC/solod/so/net/netip"
+	"github.com/BrownNPC/solod/so/testing"
 )
 
 //so:volatile

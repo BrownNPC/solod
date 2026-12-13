@@ -5,12 +5,12 @@
 package testing
 
 import (
-	"solod.dev/so/fmt"
-	"solod.dev/so/io"
-	"solod.dev/so/mem"
-	"solod.dev/so/runtime"
-	"solod.dev/so/strings"
-	"solod.dev/so/time"
+	"github.com/BrownNPC/solod/so/fmt"
+	"github.com/BrownNPC/solod/so/io"
+	"github.com/BrownNPC/solod/so/mem"
+	"github.com/BrownNPC/solod/so/runtime"
+	"github.com/BrownNPC/solod/so/strings"
+	"github.com/BrownNPC/solod/so/time"
 )
 
 // This is a simple benchmarking framework based on Go's standard library.

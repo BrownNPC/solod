@@ -17,9 +17,9 @@
 package io
 
 import (
-	"solod.dev/so/errors"
-	"solod.dev/so/mem"
-	"solod.dev/so/slices"
+	"github.com/BrownNPC/solod/so/errors"
+	"github.com/BrownNPC/solod/so/mem"
+	"github.com/BrownNPC/solod/so/slices"
 )
 
 // Seek whence values.

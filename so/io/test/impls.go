@@ -5,10 +5,10 @@
 package io_test
 
 import (
-	"solod.dev/so/bytes"
-	"solod.dev/so/io"
-	"solod.dev/so/strings"
-	"solod.dev/so/testing"
+	"github.com/BrownNPC/solod/so/bytes"
+	"github.com/BrownNPC/solod/so/io"
+	"github.com/BrownNPC/solod/so/strings"
+	"github.com/BrownNPC/solod/so/testing"
 )
 
 func TestDiscard(t *testing.T) {

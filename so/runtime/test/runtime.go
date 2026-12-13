@@ -1,8 +1,8 @@
 package runtime_test
 
 import (
-	"solod.dev/so/runtime"
-	"solod.dev/so/testing"
+	"github.com/BrownNPC/solod/so/runtime"
+	"github.com/BrownNPC/solod/so/testing"
 )
 
 func TestGOOS(t *testing.T) {

@@ -4,7 +4,7 @@ import (
 	"bytes"
 	"testing"
 
-	"solod.dev/so/unicode/utf8"
+	"github.com/BrownNPC/solod/so/unicode/utf8"
 )
 
 func BenchmarkReadString_Go(b *testing.B) {

@@ -1,10 +1,10 @@
 package atomic_test
 
 import (
-	"solod.dev/so/conc"
-	"solod.dev/so/math"
-	"solod.dev/so/sync/atomic"
-	"solod.dev/so/testing"
+	"github.com/BrownNPC/solod/so/conc"
+	"github.com/BrownNPC/solod/so/math"
+	"github.com/BrownNPC/solod/so/sync/atomic"
+	"github.com/BrownNPC/solod/so/testing"
 )
 
 func TestUint32(t *testing.T) {

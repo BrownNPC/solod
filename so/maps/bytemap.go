@@ -18,9 +18,9 @@ package maps
 import (
 	"unsafe"
 
-	"solod.dev/so/c"
-	"solod.dev/so/mem"
-	"solod.dev/so/runtime"
+	"github.com/BrownNPC/solod/so/c"
+	"github.com/BrownNPC/solod/so/mem"
+	"github.com/BrownNPC/solod/so/runtime"
 )
 
 const loadFactor = 0.85 // must be above 50%

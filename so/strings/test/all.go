@@ -8,10 +8,10 @@
 package strings_test
 
 import (
-	"solod.dev/so/io"
-	"solod.dev/so/strings"
-	"solod.dev/so/unicode"
-	"solod.dev/so/unicode/utf8"
+	"github.com/BrownNPC/solod/so/io"
+	"github.com/BrownNPC/solod/so/strings"
+	"github.com/BrownNPC/solod/so/unicode"
+	"github.com/BrownNPC/solod/so/unicode/utf8"
 )
 
 // The strings of several test cases.

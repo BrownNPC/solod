@@ -1,6 +1,6 @@
 package mem
 
-import "solod.dev/so/errors"
+import "github.com/BrownNPC/solod/so/errors"
 
 var ErrNoAlloc = errors.New("mem: allocation not allowed")
 

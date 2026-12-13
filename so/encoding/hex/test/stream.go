@@ -5,12 +5,12 @@
 package hex_test
 
 import (
-	"solod.dev/so/bytes"
-	"solod.dev/so/encoding/hex"
-	"solod.dev/so/io"
-	"solod.dev/so/mem"
-	"solod.dev/so/strings"
-	"solod.dev/so/testing"
+	"github.com/BrownNPC/solod/so/bytes"
+	"github.com/BrownNPC/solod/so/encoding/hex"
+	"github.com/BrownNPC/solod/so/io"
+	"github.com/BrownNPC/solod/so/mem"
+	"github.com/BrownNPC/solod/so/strings"
+	"github.com/BrownNPC/solod/so/testing"
 )
 
 // maxMul is the largest repeat count of the encoder and decoder test. The

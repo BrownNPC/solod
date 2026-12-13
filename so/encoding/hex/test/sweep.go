@@ -5,8 +5,8 @@
 package hex_test
 
 import (
-	"solod.dev/so/encoding/hex"
-	"solod.dev/so/testing"
+	"github.com/BrownNPC/solod/so/encoding/hex"
+	"github.com/BrownNPC/solod/so/testing"
 )
 
 func TestEncodeSweep(t *testing.T) {

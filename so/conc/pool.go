@@ -1,10 +1,10 @@
 package conc
 
 import (
-	"solod.dev/so/c"
-	"solod.dev/so/mem"
-	"solod.dev/so/runtime"
-	"solod.dev/so/sync"
+	"github.com/BrownNPC/solod/so/c"
+	"github.com/BrownNPC/solod/so/mem"
+	"github.com/BrownNPC/solod/so/runtime"
+	"github.com/BrownNPC/solod/so/sync"
 )
 
 // task is one unit of work: a type-erased body plus a pointer to its argument.

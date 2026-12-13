@@ -5,10 +5,10 @@
 package slog
 
 import (
-	"solod.dev/so/io"
-	"solod.dev/so/strconv"
-	"solod.dev/so/sync"
-	"solod.dev/so/time"
+	"github.com/BrownNPC/solod/so/io"
+	"github.com/BrownNPC/solod/so/strconv"
+	"github.com/BrownNPC/solod/so/sync"
+	"github.com/BrownNPC/solod/so/time"
 )
 
 // A Level is the importance or severity of a log event.

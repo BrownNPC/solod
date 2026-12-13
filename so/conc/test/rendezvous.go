@@ -1,10 +1,10 @@
 package conc_test
 
 import (
-	"solod.dev/so/c"
-	"solod.dev/so/conc"
-	"solod.dev/so/testing"
-	"solod.dev/so/time"
+	"github.com/BrownNPC/solod/so/c"
+	"github.com/BrownNPC/solod/so/conc"
+	"github.com/BrownNPC/solod/so/testing"
+	"github.com/BrownNPC/solod/so/time"
 )
 
 // rdvTask carries a rendezvous and the number of points to hand off.

@@ -1,8 +1,8 @@
 package uuid_bench
 
 import (
-	"solod.dev/so/testing"
-	"solod.dev/so/uuid"
+	"github.com/BrownNPC/solod/so/testing"
+	"github.com/BrownNPC/solod/so/uuid"
 )
 
 //so:volatile

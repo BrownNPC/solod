@@ -5,9 +5,9 @@
 package time_test
 
 import (
-	"solod.dev/so/math/rand"
-	"solod.dev/so/testing"
-	"solod.dev/so/time"
+	"github.com/BrownNPC/solod/so/math/rand"
+	"github.com/BrownNPC/solod/so/testing"
+	"github.com/BrownNPC/solod/so/time"
 )
 
 // randCount is the number of random values each randomized test draws.

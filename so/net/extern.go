@@ -1,6 +1,6 @@
 package net
 
-import "solod.dev/so/c"
+import "github.com/BrownNPC/solod/so/c"
 
 //so:include.c <arpa/inet.h>
 //so:include.c <errno.h>

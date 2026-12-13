@@ -1,9 +1,9 @@
 package sync_test
 
 import (
-	"solod.dev/so/conc"
-	"solod.dev/so/mem"
-	"solod.dev/so/sync"
+	"github.com/BrownNPC/solod/so/conc"
+	"github.com/BrownNPC/solod/so/mem"
+	"github.com/BrownNPC/solod/so/sync"
 )
 
 type counter struct {

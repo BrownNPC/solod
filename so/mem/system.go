@@ -1,6 +1,6 @@
 package mem
 
-import "solod.dev/so/c"
+import "github.com/BrownNPC/solod/so/c"
 
 // System is an instance of a memory allocator that uses
 // the system's malloc, realloc, and free functions.

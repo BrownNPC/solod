@@ -5,9 +5,9 @@
 package path_test
 
 import (
-	"solod.dev/so/fmt"
-	"solod.dev/so/mem"
-	"solod.dev/so/path"
+	"github.com/BrownNPC/solod/so/fmt"
+	"github.com/BrownNPC/solod/so/mem"
+	"github.com/BrownNPC/solod/so/path"
 )
 
 func ExampleBase() {

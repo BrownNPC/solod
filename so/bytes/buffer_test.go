@@ -7,7 +7,7 @@ package bytes
 import (
 	"testing"
 
-	"solod.dev/so/io"
+	"github.com/BrownNPC/solod/so/io"
 )
 
 // A panicReader panics from Read if panic is set.

@@ -5,9 +5,9 @@
 package strings
 
 import (
-	"solod.dev/so/mem"
-	"solod.dev/so/unicode"
-	"solod.dev/so/unicode/utf8"
+	"github.com/BrownNPC/solod/so/mem"
+	"github.com/BrownNPC/solod/so/unicode"
+	"github.com/BrownNPC/solod/so/unicode/utf8"
 )
 
 var asciiSpace = [256]uint8{'\t': 1, '\n': 1, '\v': 1, '\f': 1, '\r': 1, ' ': 1}

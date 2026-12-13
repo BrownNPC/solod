@@ -1,9 +1,9 @@
 package io_bench
 
 import (
-	"solod.dev/so/bytes"
-	"solod.dev/so/io"
-	"solod.dev/so/testing"
+	"github.com/BrownNPC/solod/so/bytes"
+	"github.com/BrownNPC/solod/so/io"
+	"github.com/BrownNPC/solod/so/testing"
 )
 
 func BenchmarkCopyNSmall_So(b *testing.B) {

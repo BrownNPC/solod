@@ -5,9 +5,9 @@
 package binary_test
 
 import (
-	"solod.dev/so/bytes"
-	"solod.dev/so/math/rand"
-	"solod.dev/so/testing"
+	"github.com/BrownNPC/solod/so/bytes"
+	"github.com/BrownNPC/solod/so/math/rand"
+	"github.com/BrownNPC/solod/so/testing"
 )
 
 // check converts one value with one order and compares Put, Uint and Append

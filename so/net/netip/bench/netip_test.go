@@ -3,7 +3,7 @@ package netip_bench
 import (
 	"testing"
 
-	"solod.dev/so/net/netip"
+	"github.com/BrownNPC/solod/so/net/netip"
 )
 
 func BenchmarkParse_v4_Go(b *testing.B) {

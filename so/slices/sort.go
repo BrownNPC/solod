@@ -3,10 +3,10 @@ package slices
 import (
 	gocmp "cmp"
 
-	"solod.dev/so/c"
-	"solod.dev/so/cmp"
-	"solod.dev/so/math/bits"
-	"solod.dev/so/mem"
+	"github.com/BrownNPC/solod/so/c"
+	"github.com/BrownNPC/solod/so/cmp"
+	"github.com/BrownNPC/solod/so/math/bits"
+	"github.com/BrownNPC/solod/so/mem"
 )
 
 // Sorter provides comparison and swapping

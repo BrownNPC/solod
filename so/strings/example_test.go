@@ -7,9 +7,9 @@ package strings_test
 import (
 	"unsafe"
 
-	"solod.dev/so/fmt"
-	"solod.dev/so/strings"
-	"solod.dev/so/unicode"
+	"github.com/BrownNPC/solod/so/fmt"
+	"github.com/BrownNPC/solod/so/strings"
+	"github.com/BrownNPC/solod/so/unicode"
 )
 
 func ExampleClone() {

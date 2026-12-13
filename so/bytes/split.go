@@ -5,8 +5,8 @@
 package bytes
 
 import (
-	"solod.dev/so/mem"
-	"solod.dev/so/unicode/utf8"
+	"github.com/BrownNPC/solod/so/mem"
+	"github.com/BrownNPC/solod/so/unicode/utf8"
 )
 
 // Split slices s into all subslices separated by sep and returns a slice of

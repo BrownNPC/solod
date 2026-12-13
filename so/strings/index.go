@@ -5,8 +5,8 @@
 package strings
 
 import (
-	"solod.dev/so/bytealg"
-	"solod.dev/so/unicode/utf8"
+	"github.com/BrownNPC/solod/so/bytealg"
+	"github.com/BrownNPC/solod/so/unicode/utf8"
 )
 
 // asciiSet is a 32-byte value, where each bit represents the presence of a

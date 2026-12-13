@@ -1,8 +1,8 @@
 package bytealg_test
 
 import (
-	"solod.dev/so/bytealg"
-	"solod.dev/so/testing"
+	"github.com/BrownNPC/solod/so/bytealg"
+	"github.com/BrownNPC/solod/so/testing"
 )
 
 // maxWord is the length of the longest word of a sweep.

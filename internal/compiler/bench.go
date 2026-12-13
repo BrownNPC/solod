@@ -59,8 +59,8 @@ func emitBenchRunner(s suite, runPrefix string) []byte {
 	b.WriteString(benchKind.header())
 
 	b.WriteString("import (\n")
-	b.WriteString("\t\"solod.dev/so/mem\"\n")
-	b.WriteString("\t\"solod.dev/so/testing\"\n\n")
+	b.WriteString("\t\"github.com/BrownNPC/solod/so/mem\"\n")
+	b.WriteString("\t\"github.com/BrownNPC/solod/so/testing\"\n\n")
 	fmt.Fprintf(&b, "\t%s %q\n", s.pkg, s.path)
 	b.WriteString(")\n\n")
 

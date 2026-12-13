@@ -5,9 +5,9 @@
 package path
 
 import (
-	"solod.dev/so/bytealg"
-	"solod.dev/so/errors"
-	"solod.dev/so/unicode/utf8"
+	"github.com/BrownNPC/solod/so/bytealg"
+	"github.com/BrownNPC/solod/so/errors"
+	"github.com/BrownNPC/solod/so/unicode/utf8"
 )
 
 // ErrBadPattern indicates a pattern was malformed.

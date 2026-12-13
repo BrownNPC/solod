@@ -220,7 +220,7 @@ func (g *Generator) cIntrinsic(expr ast.Expr) (string, bool) {
 		return "", false
 	}
 	obj := g.types.Uses[sel.Sel]
-	if obj == nil || obj.Pkg() == nil || obj.Pkg().Path() != "solod.dev/so/c" {
+	if obj == nil || obj.Pkg() == nil || obj.Pkg().Path() != "github.com/BrownNPC/solod/so/c" {
 		return "", false
 	}
 	if len(call.Args) != 1 {

@@ -4,7 +4,7 @@
 
 package strconv
 
-import "solod.dev/so/errors"
+import "github.com/BrownNPC/solod/so/errors"
 
 var ErrRange = errors.New("value out of range")
 var ErrSyntax = errors.New("invalid syntax")

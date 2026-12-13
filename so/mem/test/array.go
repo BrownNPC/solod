@@ -1,9 +1,9 @@
 package mem_test
 
 import (
-	"solod.dev/so/c"
-	"solod.dev/so/mem"
-	"solod.dev/so/testing"
+	"github.com/BrownNPC/solod/so/c"
+	"github.com/BrownNPC/solod/so/mem"
+	"github.com/BrownNPC/solod/so/testing"
 )
 
 func TestArray(t *testing.T) {

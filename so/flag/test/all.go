@@ -5,8 +5,8 @@
 package flag_test
 
 import (
-	"solod.dev/so/errors"
-	"solod.dev/so/flag"
+	"github.com/BrownNPC/solod/so/errors"
+	"github.com/BrownNPC/solod/so/flag"
 )
 
 // errFail is the error of the Value that fails on purpose.

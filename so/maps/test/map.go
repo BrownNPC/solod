@@ -1,9 +1,9 @@
 package maps_test
 
 import (
-	"solod.dev/so/maps"
-	"solod.dev/so/mem"
-	"solod.dev/so/testing"
+	"github.com/BrownNPC/solod/so/maps"
+	"github.com/BrownNPC/solod/so/mem"
+	"github.com/BrownNPC/solod/so/testing"
 )
 
 func TestSetGet(t *testing.T) {

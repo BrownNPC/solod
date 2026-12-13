@@ -1,9 +1,9 @@
 package json
 
 import (
-	"solod.dev/so/io"
-	"solod.dev/so/strconv"
-	"solod.dev/so/unicode/utf8"
+	"github.com/BrownNPC/solod/so/io"
+	"github.com/BrownNPC/solod/so/strconv"
+	"github.com/BrownNPC/solod/so/unicode/utf8"
 )
 
 const (

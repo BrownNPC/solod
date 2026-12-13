@@ -10,8 +10,8 @@ import (
 	"crypto/rand"
 	"unsafe"
 
-	"solod.dev/so/io"
-	_ "solod.dev/so/runtime"
+	"github.com/BrownNPC/solod/so/io"
+	_ "github.com/BrownNPC/solod/so/runtime"
 )
 
 //so:embed rand.h

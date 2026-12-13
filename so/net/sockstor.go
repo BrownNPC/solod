@@ -1,9 +1,9 @@
 package net
 
 import (
-	"solod.dev/so/c"
-	"solod.dev/so/mem"
-	"solod.dev/so/net/netip"
+	"github.com/BrownNPC/solod/so/c"
+	"github.com/BrownNPC/solod/so/mem"
+	"github.com/BrownNPC/solod/so/net/netip"
 )
 
 // sockAddr returns a *sockaddr view of the address storage.

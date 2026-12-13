@@ -4,10 +4,10 @@
 package fmt_test
 
 import (
-	"solod.dev/so/fmt"
-	"solod.dev/so/math"
-	"solod.dev/so/strings"
-	"solod.dev/so/testing"
+	"github.com/BrownNPC/solod/so/fmt"
+	"github.com/BrownNPC/solod/so/math"
+	"github.com/BrownNPC/solod/so/strings"
+	"github.com/BrownNPC/solod/so/testing"
 )
 
 func TestVerbInt(t *testing.T) {

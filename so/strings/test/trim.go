@@ -7,8 +7,8 @@ package strings_test
 import (
 	"unsafe"
 
-	"solod.dev/so/strings"
-	"solod.dev/so/testing"
+	"github.com/BrownNPC/solod/so/strings"
+	"github.com/BrownNPC/solod/so/testing"
 )
 
 // The trim functions, by number. A table holds the number instead of the

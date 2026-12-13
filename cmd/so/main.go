@@ -8,7 +8,7 @@ import (
 	"os/exec"
 	"path/filepath"
 
-	"solod.dev/internal/compiler"
+	"github.com/BrownNPC/solod/internal/compiler"
 )
 
 func main() {

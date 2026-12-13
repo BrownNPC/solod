@@ -5,8 +5,8 @@
 package io_test
 
 import (
-	"solod.dev/so/errors"
-	"solod.dev/so/io"
+	"github.com/BrownNPC/solod/so/errors"
+	"github.com/BrownNPC/solod/so/io"
 )
 
 // The errors of the io tests, by number.

@@ -1,8 +1,8 @@
 package strconv_test
 
 import (
-	"solod.dev/so/strconv"
-	"solod.dev/so/testing"
+	"github.com/BrownNPC/solod/so/strconv"
+	"github.com/BrownNPC/solod/so/testing"
 )
 
 // An itoaCase is a test case of FormatInt and AppendInt.

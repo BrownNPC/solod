@@ -9,7 +9,7 @@ import (
 	"testing"
 	stdunicode "unicode"
 
-	"solod.dev/so/unicode"
+	"github.com/BrownNPC/solod/so/unicode"
 )
 
 // rot13 moves a letter 13 places along the alphabet. rot13 is its own inverse.

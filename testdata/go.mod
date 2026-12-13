@@ -2,6 +2,6 @@ module example
 
 go 1.26
 
-require solod.dev v0.0.0
+require github.com/BrownNPC/solod v0.0.0
 
-replace solod.dev => ../
+replace github.com/BrownNPC/solod => ../

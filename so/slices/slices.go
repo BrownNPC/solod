@@ -7,9 +7,9 @@ package slices
 import (
 	"unsafe"
 
-	"solod.dev/so/c"
-	"solod.dev/so/cmp"
-	"solod.dev/so/mem"
+	"github.com/BrownNPC/solod/so/c"
+	"github.com/BrownNPC/solod/so/cmp"
+	"github.com/BrownNPC/solod/so/mem"
 )
 
 //so:embed slices.h

@@ -8,9 +8,9 @@ import (
 	stdhex "encoding/hex"
 	"testing"
 
-	"solod.dev/so/bytes"
-	"solod.dev/so/io"
-	"solod.dev/so/mem"
+	"github.com/BrownNPC/solod/so/bytes"
+	"github.com/BrownNPC/solod/so/io"
+	"github.com/BrownNPC/solod/so/mem"
 )
 
 // The kinds of a decode error.

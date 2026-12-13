@@ -5,8 +5,8 @@
 package path_test
 
 import (
-	"solod.dev/so/path"
-	"solod.dev/so/testing"
+	"github.com/BrownNPC/solod/so/path"
+	"github.com/BrownNPC/solod/so/testing"
 )
 
 // A matchCase is a test case of Match. ErrBadPattern is the only error the

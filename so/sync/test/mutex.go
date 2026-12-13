@@ -1,10 +1,10 @@
 package sync_test
 
 import (
-	"solod.dev/so/conc"
-	"solod.dev/so/sync"
-	"solod.dev/so/testing"
-	"solod.dev/so/time"
+	"github.com/BrownNPC/solod/so/conc"
+	"github.com/BrownNPC/solod/so/sync"
+	"github.com/BrownNPC/solod/so/testing"
+	"github.com/BrownNPC/solod/so/time"
 )
 
 // counter is a shared count guarded by a mutex.

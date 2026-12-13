@@ -1,10 +1,10 @@
 package bytes_test
 
 import (
-	"solod.dev/so/bytes"
-	"solod.dev/so/mem"
-	"solod.dev/so/testing"
-	"solod.dev/so/unicode/utf8"
+	"github.com/BrownNPC/solod/so/bytes"
+	"github.com/BrownNPC/solod/so/mem"
+	"github.com/BrownNPC/solod/so/testing"
+	"github.com/BrownNPC/solod/so/unicode/utf8"
 )
 
 // maxWord is the length of the longest word of a search sweep.

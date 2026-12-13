@@ -5,11 +5,11 @@
 package bufio
 
 import (
-	"solod.dev/so/bytes"
-	"solod.dev/so/errors"
-	"solod.dev/so/io"
-	"solod.dev/so/mem"
-	"solod.dev/so/unicode/utf8"
+	"github.com/BrownNPC/solod/so/bytes"
+	"github.com/BrownNPC/solod/so/errors"
+	"github.com/BrownNPC/solod/so/io"
+	"github.com/BrownNPC/solod/so/mem"
+	"github.com/BrownNPC/solod/so/unicode/utf8"
 )
 
 const maxInt = int(uint64(^uint(0)) >> 1)

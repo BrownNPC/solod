@@ -5,8 +5,8 @@
 package time_test
 
 import (
-	"solod.dev/so/math"
-	"solod.dev/so/time"
+	"github.com/BrownNPC/solod/so/math"
+	"github.com/BrownNPC/solod/so/time"
 )
 
 // The limits of a Duration.

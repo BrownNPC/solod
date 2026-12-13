@@ -5,10 +5,10 @@
 package flag_test
 
 import (
-	"solod.dev/so/flag"
-	"solod.dev/so/os"
-	"solod.dev/so/strings"
-	"solod.dev/so/testing"
+	"github.com/BrownNPC/solod/so/flag"
+	"github.com/BrownNPC/solod/so/os"
+	"github.com/BrownNPC/solod/so/strings"
+	"github.com/BrownNPC/solod/so/testing"
 )
 
 // The flags of this file go to the command line set, which the whole program

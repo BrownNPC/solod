@@ -1,9 +1,9 @@
 package conc_test
 
 import (
-	"solod.dev/so/conc"
-	"solod.dev/so/fmt"
-	"solod.dev/so/mem"
+	"github.com/BrownNPC/solod/so/conc"
+	"github.com/BrownNPC/solod/so/fmt"
+	"github.com/BrownNPC/solod/so/mem"
 )
 
 // Task carries one task's input and output.

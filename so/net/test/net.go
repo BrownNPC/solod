@@ -1,9 +1,9 @@
 package net_test
 
 import (
-	"solod.dev/so/mem"
-	"solod.dev/so/net"
-	"solod.dev/so/testing"
+	"github.com/BrownNPC/solod/so/mem"
+	"github.com/BrownNPC/solod/so/net"
+	"github.com/BrownNPC/solod/so/testing"
 )
 
 // The error a bad address text must give.

@@ -1,9 +1,9 @@
 package path_bench
 
 import (
-	"solod.dev/so/mem"
-	"solod.dev/so/path"
-	"solod.dev/so/testing"
+	"github.com/BrownNPC/solod/so/mem"
+	"github.com/BrownNPC/solod/so/path"
+	"github.com/BrownNPC/solod/so/testing"
 )
 
 //so:volatile

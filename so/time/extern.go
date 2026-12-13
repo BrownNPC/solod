@@ -1,6 +1,6 @@
 package time
 
-import "solod.dev/so/c"
+import "github.com/BrownNPC/solod/so/c"
 
 //so:embed time.h
 var time_h string

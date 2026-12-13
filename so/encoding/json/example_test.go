@@ -1,10 +1,10 @@
 package json_test
 
 import (
-	"solod.dev/so/encoding/json"
-	"solod.dev/so/fmt"
-	"solod.dev/so/mem"
-	"solod.dev/so/strings"
+	"github.com/BrownNPC/solod/so/encoding/json"
+	"github.com/BrownNPC/solod/so/fmt"
+	"github.com/BrownNPC/solod/so/mem"
+	"github.com/BrownNPC/solod/so/strings"
 )
 
 type Money struct {

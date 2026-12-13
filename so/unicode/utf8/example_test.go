@@ -5,8 +5,8 @@
 package utf8_test
 
 import (
-	"solod.dev/so/fmt"
-	"solod.dev/so/unicode/utf8"
+	"github.com/BrownNPC/solod/so/fmt"
+	"github.com/BrownNPC/solod/so/unicode/utf8"
 )
 
 func ExampleDecodeLastRune() {

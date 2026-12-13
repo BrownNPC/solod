@@ -1,6 +1,6 @@
 package os
 
-import "solod.dev/so/c"
+import "github.com/BrownNPC/solod/so/c"
 
 //so:include <dirent.h>
 //so:include <fcntl.h>

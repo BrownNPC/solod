@@ -1,9 +1,9 @@
 package conc_test
 
 import (
-	"solod.dev/so/conc"
-	"solod.dev/so/errors"
-	"solod.dev/so/testing"
+	"github.com/BrownNPC/solod/so/conc"
+	"github.com/BrownNPC/solod/so/errors"
+	"github.com/BrownNPC/solod/so/testing"
 )
 
 // Task carries one task's input, output and error through a *Task.

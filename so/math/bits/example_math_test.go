@@ -7,7 +7,7 @@ package bits_test
 import (
 	"fmt"
 
-	"solod.dev/so/math/bits"
+	"github.com/BrownNPC/solod/so/math/bits"
 )
 
 func ExampleAdd32() {

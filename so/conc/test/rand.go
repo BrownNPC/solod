@@ -1,9 +1,9 @@
 package conc_test
 
 import (
-	"solod.dev/so/conc"
-	"solod.dev/so/math/rand"
-	"solod.dev/so/testing"
+	"github.com/BrownNPC/solod/so/conc"
+	"github.com/BrownNPC/solod/so/math/rand"
+	"github.com/BrownNPC/solod/so/testing"
 )
 
 // randArg carries the values one thread draws

@@ -5,8 +5,8 @@
 package netip_test
 
 import (
-	"solod.dev/so/encoding/binary"
-	"solod.dev/so/net/netip"
+	"github.com/BrownNPC/solod/so/encoding/binary"
+	"github.com/BrownNPC/solod/so/net/netip"
 )
 
 // bufLen is the length of a text buffer. It holds the longest address text

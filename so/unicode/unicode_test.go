@@ -7,7 +7,7 @@ package unicode_test
 import (
 	"testing"
 
-	. "solod.dev/so/unicode"
+	. "github.com/BrownNPC/solod/so/unicode"
 )
 
 func FuzzRune(f *testing.F) {

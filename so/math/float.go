@@ -4,7 +4,7 @@
 
 package math
 
-import "solod.dev/so/c"
+import "github.com/BrownNPC/solod/so/c"
 
 // Copysign returns a value with the magnitude of f
 // and the sign of sign.

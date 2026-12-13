@@ -1,6 +1,6 @@
 package net_test
 
-import "solod.dev/so/net"
+import "github.com/BrownNPC/solod/so/net"
 
 // Connect to a TCP server, send a request, and read the reply.
 func ExampleDialTCP() {

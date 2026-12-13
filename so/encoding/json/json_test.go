@@ -3,8 +3,8 @@ package json
 import (
 	"testing"
 
-	"solod.dev/so/io"
-	"solod.dev/so/mem"
+	"github.com/BrownNPC/solod/so/io"
+	"github.com/BrownNPC/solod/so/mem"
 )
 
 // reader is an io.Reader over a byte slice that hands back at most chunk bytes

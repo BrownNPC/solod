@@ -5,9 +5,9 @@
 package netip
 
 import (
-	"solod.dev/so/bytealg"
-	"solod.dev/so/encoding/binary"
-	"solod.dev/so/strconv"
+	"github.com/BrownNPC/solod/so/bytealg"
+	"github.com/BrownNPC/solod/so/encoding/binary"
+	"github.com/BrownNPC/solod/so/strconv"
 )
 
 // Maximum length of an IP address string.

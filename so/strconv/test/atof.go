@@ -1,10 +1,10 @@
 package strconv_test
 
 import (
-	"solod.dev/so/math"
-	"solod.dev/so/math/rand"
-	"solod.dev/so/strconv"
-	"solod.dev/so/testing"
+	"github.com/BrownNPC/solod/so/math"
+	"github.com/BrownNPC/solod/so/math/rand"
+	"github.com/BrownNPC/solod/so/strconv"
+	"github.com/BrownNPC/solod/so/testing"
 )
 
 // An atofCase is a test case of ParseFloat. The out field holds the text that

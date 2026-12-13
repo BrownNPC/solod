@@ -1,12 +1,12 @@
 package slices_test
 
 import (
-	"solod.dev/so/cmp"
-	"solod.dev/so/math"
-	"solod.dev/so/math/bits"
-	"solod.dev/so/math/rand"
-	"solod.dev/so/slices"
-	"solod.dev/so/testing"
+	"github.com/BrownNPC/solod/so/cmp"
+	"github.com/BrownNPC/solod/so/math"
+	"github.com/BrownNPC/solod/so/math/bits"
+	"github.com/BrownNPC/solod/so/math/rand"
+	"github.com/BrownNPC/solod/so/slices"
+	"github.com/BrownNPC/solod/so/testing"
 )
 
 func descInt(a, b any) int {

@@ -3,7 +3,7 @@ package time
 import (
 	"unsafe"
 
-	"solod.dev/so/c"
+	"github.com/BrownNPC/solod/so/c"
 )
 
 // Commonly used layouts for Format and Parse.

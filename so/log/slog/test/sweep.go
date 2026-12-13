@@ -1,9 +1,9 @@
 package slog_test
 
 import (
-	"solod.dev/so/log/slog"
-	"solod.dev/so/strings"
-	"solod.dev/so/testing"
+	"github.com/BrownNPC/solod/so/log/slog"
+	"github.com/BrownNPC/solod/so/strings"
+	"github.com/BrownNPC/solod/so/testing"
 )
 
 // The alphabet and the longest word of the sweeps. The alphabet holds the

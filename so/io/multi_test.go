@@ -9,8 +9,8 @@ import (
 	stdstrings "strings"
 	"testing"
 
-	"solod.dev/so/io"
-	"solod.dev/so/strings"
+	"github.com/BrownNPC/solod/so/io"
+	"github.com/BrownNPC/solod/so/strings"
 )
 
 // cut3 splits data into three parts at the two given points.

@@ -1,9 +1,9 @@
 package conc
 
 import (
-	"solod.dev/so/c"
-	"solod.dev/so/mem"
-	"solod.dev/so/time"
+	"github.com/BrownNPC/solod/so/c"
+	"github.com/BrownNPC/solod/so/mem"
+	"github.com/BrownNPC/solod/so/time"
 )
 
 // Chan is a thread-safe FIFO channel, similar to Go's built-in `chan T`.

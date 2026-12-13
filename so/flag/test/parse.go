@@ -5,9 +5,9 @@
 package flag_test
 
 import (
-	"solod.dev/so/flag"
-	"solod.dev/so/io"
-	"solod.dev/so/testing"
+	"github.com/BrownNPC/solod/so/flag"
+	"github.com/BrownNPC/solod/so/io"
+	"github.com/BrownNPC/solod/so/testing"
 )
 
 func TestParse(t *testing.T) {

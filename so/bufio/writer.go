@@ -1,9 +1,9 @@
 package bufio
 
 import (
-	"solod.dev/so/io"
-	"solod.dev/so/mem"
-	"solod.dev/so/unicode/utf8"
+	"github.com/BrownNPC/solod/so/io"
+	"github.com/BrownNPC/solod/so/mem"
+	"github.com/BrownNPC/solod/so/unicode/utf8"
 )
 
 // Writer implements buffering for an [io.Writer] object.

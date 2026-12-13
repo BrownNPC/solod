@@ -235,7 +235,7 @@ func emitTestRunner(suites []suite, runPrefix string) []byte {
 	b.WriteString(testKind.header())
 
 	b.WriteString("import (\n")
-	b.WriteString("\t\"solod.dev/so/testing\"\n\n")
+	b.WriteString("\t\"github.com/BrownNPC/solod/so/testing\"\n\n")
 	for _, s := range suites {
 		fmt.Fprintf(&b, "\t%s %q\n", s.pkg, s.path)
 	}

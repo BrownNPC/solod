@@ -3,9 +3,9 @@ package maps
 import (
 	"unsafe"
 
-	"solod.dev/so/c"
-	_ "solod.dev/so/math/bits"
-	"solod.dev/so/mem"
+	"github.com/BrownNPC/solod/so/c"
+	_ "github.com/BrownNPC/solod/so/math/bits"
+	"github.com/BrownNPC/solod/so/mem"
 )
 
 // wymum performs 128-bit multiply-and-mix.

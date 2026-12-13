@@ -7,10 +7,10 @@ package bytes
 // Simple byte buffer for marshaling data.
 
 import (
-	"solod.dev/so/io"
-	"solod.dev/so/mem"
-	"solod.dev/so/slices"
-	"solod.dev/so/unicode/utf8"
+	"github.com/BrownNPC/solod/so/io"
+	"github.com/BrownNPC/solod/so/mem"
+	"github.com/BrownNPC/solod/so/slices"
+	"github.com/BrownNPC/solod/so/unicode/utf8"
 )
 
 // MinRead is the minimum slice size passed to a [Buffer.Read] call by

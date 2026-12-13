@@ -1,10 +1,10 @@
 package os_test
 
 import (
-	"solod.dev/so/mem"
-	"solod.dev/so/os"
-	"solod.dev/so/strings"
-	"solod.dev/so/testing"
+	"github.com/BrownNPC/solod/so/mem"
+	"github.com/BrownNPC/solod/so/os"
+	"github.com/BrownNPC/solod/so/strings"
+	"github.com/BrownNPC/solod/so/testing"
 )
 
 func TestTempDir(t *testing.T) {

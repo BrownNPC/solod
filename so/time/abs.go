@@ -4,7 +4,7 @@
 
 package time
 
-import "solod.dev/so/math/bits"
+import "github.com/BrownNPC/solod/so/math/bits"
 
 // A Month specifies a month of the year (January = 1, ...).
 type Month int
