@@ -190,36 +190,34 @@ type resultTypeInfo struct {
 }
 
 // collectResultTypes collects result types for (T, error) returns.
+// It checks functions, methods and interface methods, because an interface
+// may be the only declaration that returns a custom struct.
 func (g *Generator) collectResultTypes() {
 	seen := make(map[string]bool)
-	for _, sym := range g.symbols {
-		if sym.kind != symbolFunc && sym.kind != symbolMethod {
-			continue
-		}
-		sig := g.types.ObjectOf(sym.funcDecl.Name).Type().(*types.Signature)
+	add := func(node ast.Node, sig *types.Signature) {
 		if sig.Results().Len() != 2 {
-			continue
+			return
 		}
 		first := sig.Results().At(0).Type()
 		second := sig.Results().At(1).Type()
 		if !isErrorType(second) {
-			continue
+			return
 		}
 		named, ok := types.Unalias(first).(*types.Named)
 		if !ok {
-			continue
+			return
 		}
 		if _, ok := named.Underlying().(*types.Struct); !ok {
-			continue
+			return
 		}
 		// Only handle types from the current package.
 		if named.Obj().Pkg() != g.pkg.Types {
-			continue
+			return
 		}
-		valType := g.mapTypeName(sym.funcDecl, named)
+		valType := g.mapTypeName(node, named)
 		cName := valType + "Result"
 		if seen[cName] {
-			continue
+			return
 		}
 		seen[cName] = true
 		g.resultTypes = append(g.resultTypes, resultTypeInfo{
@@ -228,6 +226,36 @@ func (g *Generator) collectResultTypes() {
 			exported: ast.IsExported(named.Obj().Name()),
 		})
 	}
+
+	for _, sym := range g.symbols {
+		switch sym.kind {
+		case symbolFunc, symbolMethod:
+			sig := g.types.ObjectOf(sym.funcDecl.Name).Type().(*types.Signature)
+			add(sym.funcDecl, sig)
+		case symbolType:
+			typ := g.types.Defs[sym.typeSpec.Name].Type()
+			if isConstraintInterface(typ) {
+				continue
+			}
+			iface, ok := typ.Underlying().(*types.Interface)
+			if !ok {
+				continue
+			}
+			for m := range iface.Methods() {
+				add(sym.typeSpec, m.Type().(*types.Signature))
+			}
+		}
+	}
+}
+
+// isResultTypeName reports whether cName names an auto-generated result type.
+func (g *Generator) isResultTypeName(cName string) bool {
+	for _, typ := range g.resultTypes {
+		if typ.cName == cName {
+			return true
+		}
+	}
+	return false
 }
 
 // resultTypesFor returns the auto-generated result types filtered by export status.

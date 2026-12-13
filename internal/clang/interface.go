@@ -39,7 +39,41 @@ func (g *Generator) emitInterfaceTypeSpec(w io.Writer, spec *ast.TypeSpec) {
 		fmt.Fprintf(w, "    %s (*%s)(%s);\n", retType, m.Name(), params.String())
 	}
 	fmt.Fprintf(w, "} %s;\n", cName)
-	g.emitInterfaceMethods(w, spec, iface, cName)
+	if !g.interfaceWaitsForResultType(spec, iface) {
+		g.emitInterfaceMethods(w, spec, iface, cName)
+	}
+}
+
+// interfaceWaitsForResultType reports whether an interface's dispatch
+// functions must wait until the auto-generated result types are defined.
+// A dispatch function is a C function definition, and C requires a complete
+// return type, while a result type is only complete after its definition,
+// which follows the regular type declarations.
+func (g *Generator) interfaceWaitsForResultType(spec *ast.TypeSpec, iface *types.Interface) bool {
+	for m := range iface.Methods() {
+		sig := m.Type().(*types.Signature)
+		if g.isResultTypeName(g.returnType(spec, sig)) {
+			return true
+		}
+	}
+	return false
+}
+
+// emitDeferredInterfaceMethods emits dispatch functions for the interfaces
+// that wait for an auto-generated result type definition.
+func (g *Generator) emitDeferredInterfaceMethods(w io.Writer, typeSyms []symbol) {
+	for _, sym := range typeSyms {
+		if _, ok := sym.typeSpec.Type.(*ast.InterfaceType); !ok {
+			continue
+		}
+		typ := types.Unalias(g.types.Defs[sym.typeSpec.Name].Type()).(*types.Named)
+		iface := typ.Underlying().(*types.Interface)
+		if iface.Empty() || !g.interfaceWaitsForResultType(sym.typeSpec, iface) {
+			continue
+		}
+		cName := g.mapObjName(g.types.Defs[sym.typeSpec.Name])
+		g.emitInterfaceMethods(w, sym.typeSpec, iface, cName)
+	}
 }
 
 // emitInterfaceMethods emits a dispatch function for every interface method.

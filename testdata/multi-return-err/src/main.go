@@ -6,11 +6,26 @@ type Reader interface {
 	Read(buf int) (int, error)
 }
 
+// FileReader references FileResult before File is defined.
+type FileReader interface {
+	ReadFile() (File, error)
+}
+
+// SpriteFactory is the only declaration returning Sprite,
+// so SpriteResult comes from the interface method.
+type SpriteFactory interface {
+	NewSprite() (Sprite, error)
+}
+
 // FileFactory references FileResult before File is defined.
 type FileFactory func() (File, error)
 
 type File struct {
 	size int
+}
+
+type Sprite struct {
+	id int
 }
 
 func makeFile(size int) (File, error) {
@@ -23,6 +38,11 @@ func (f *File) Read(buf int) (int, error) {
 }
 
 var file File
+
+// pointReader references pointResult before point is defined.
+type pointReader interface {
+	ReadPoint() (point, error)
+}
 
 type point struct {
 	x, y int

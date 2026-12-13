@@ -59,6 +59,9 @@ func (g *Generator) emitHeaderDecls(w io.Writer) {
 	}
 
 	g.emitResultTypes(w, true)
+	// Interfaces returning a result type need that type complete before their
+	// dispatch functions, so they are emitted after the result types.
+	g.emitDeferredInterfaceMethods(w, typeSyms)
 
 	// Phase 2: exported const/var declarations from collected symbols.
 	var varSyms []symbol

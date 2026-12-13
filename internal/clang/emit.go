@@ -152,6 +152,9 @@ func (g *Generator) emitImpl(w io.Writer) {
 	g.emitEmbeds(w, g.embeds.impl)
 	g.emitUnexportedTypes(w)
 	g.emitResultTypes(w, false)
+	// Interfaces returning a result type need that type complete before their
+	// dispatch functions, so they are emitted after the result types.
+	g.emitDeferredInterfaceMethods(w, g.typeSymbols(false))
 	// Forward func decls before package vars: a package-var initializer may
 	// reference a function (e.g. a func-typed struct field), and a function
 	// prototype never references a package var, so this order satisfies both.

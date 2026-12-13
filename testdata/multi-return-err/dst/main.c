@@ -5,6 +5,12 @@
 typedef struct point point;
 typedef struct pointResult pointResult;
 
+// pointReader references pointResult before point is defined.
+typedef struct pointReader {
+    void* self;
+    pointResult (*ReadPoint)(void* self);
+} pointReader;
+
 typedef struct point {
     so_int x;
     so_int y;
@@ -16,6 +22,10 @@ typedef struct pointResult {
     point val;
     so_Error err;
 } pointResult;
+
+static inline so_unused pointResult pointReader_ReadPoint(pointReader self) {
+    return self.ReadPoint(self.self);
+}
 
 // -- Forward declarations --
 static main_FileResult makeFile(so_int size);
