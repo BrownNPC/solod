@@ -4,6 +4,7 @@
 // -- Types --
 
 typedef struct sub_Point sub_Point;
+typedef struct sub_PointResult sub_PointResult;
 
 typedef struct sub_Point {
     so_int X;

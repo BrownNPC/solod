@@ -41,10 +41,11 @@ func (g *Generator) emitImports(w io.Writer) {
 func (g *Generator) emitHeaderDecls(w io.Writer) {
 	// Phase 1: exported types from collected symbols.
 	typeSyms := g.typeSymbols(true)
-	if len(typeSyms) > 0 {
+	resultTypes := g.resultTypesFor(true)
+	if len(typeSyms) > 0 || len(resultTypes) > 0 {
 		fmt.Fprintln(w)
 		fmt.Fprintln(w, "// -- Types --")
-		g.emitForwardTypeDecls(w, typeSyms)
+		g.emitForwardTypeDecls(w, typeSyms, resultTypes)
 		for _, sym := range typeSyms {
 			// The CommentMap might attach the doc comment to either decl
 			// or type spec, depending on whether it's a standalone or

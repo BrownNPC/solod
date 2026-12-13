@@ -54,12 +54,13 @@ func (g *Generator) emitPackageVars(w io.Writer) {
 // Emitted before package vars so that compound literals can reference them.
 func (g *Generator) emitUnexportedTypes(w io.Writer) {
 	typeSyms := g.typeSymbols(false)
-	if len(typeSyms) == 0 {
+	resultTypes := g.resultTypesFor(false)
+	if len(typeSyms) == 0 && len(resultTypes) == 0 {
 		return
 	}
 	fmt.Fprintln(w)
 	fmt.Fprintln(w, "// -- Types --")
-	g.emitForwardTypeDecls(w, typeSyms)
+	g.emitForwardTypeDecls(w, typeSyms, resultTypes)
 	for _, sym := range typeSyms {
 		hasDocs := g.emitComments(w, sym.genDecl, sym.typeSpec)
 		if !hasDocs && isBlockTypeSpec(sym.typeSpec) {
@@ -70,8 +71,9 @@ func (g *Generator) emitUnexportedTypes(w io.Writer) {
 }
 
 // emitForwardTypeDecls writes forward declarations for struct types
-// so that self-referencing and out-of-order references resolve.
-func (g *Generator) emitForwardTypeDecls(w io.Writer, typeSyms []symbol) {
+// (including auto-generated result types) so that self-referencing
+// and out-of-order references resolve.
+func (g *Generator) emitForwardTypeDecls(w io.Writer, typeSyms []symbol, resultTypes []resultTypeInfo) {
 	var structs, refs []symbol
 	for _, sym := range typeSyms {
 		switch {
@@ -81,12 +83,15 @@ func (g *Generator) emitForwardTypeDecls(w io.Writer, typeSyms []symbol) {
 			refs = append(refs, sym)
 		}
 	}
-	if len(structs) == 0 && len(refs) == 0 {
+	if len(structs) == 0 && len(refs) == 0 && len(resultTypes) == 0 {
 		return
 	}
 	for _, sym := range structs {
 		cName := g.mapObjName(g.types.Defs[sym.typeSpec.Name])
 		fmt.Fprintf(w, "\ntypedef struct %s %s;", cName, cName)
+	}
+	for _, typ := range resultTypes {
+		fmt.Fprintf(w, "\ntypedef struct %s %s;", typ.cName, typ.cName)
 	}
 	fmt.Fprintln(w)
 	// typeSyms is sorted, so a typedef follows the type it names.

@@ -230,14 +230,20 @@ func (g *Generator) collectResultTypes() {
 	}
 }
 
-// emitResultTypes writes auto-generated result type structs filtered by export status.
-func (g *Generator) emitResultTypes(w io.Writer, exported bool) {
+// resultTypesFor returns the auto-generated result types filtered by export status.
+func (g *Generator) resultTypesFor(exported bool) []resultTypeInfo {
 	var resTypes []resultTypeInfo
 	for _, typ := range g.resultTypes {
 		if typ.exported == exported {
 			resTypes = append(resTypes, typ)
 		}
 	}
+	return resTypes
+}
+
+// emitResultTypes writes auto-generated result type structs filtered by export status.
+func (g *Generator) emitResultTypes(w io.Writer, exported bool) {
+	resTypes := g.resultTypesFor(exported)
 	if len(resTypes) == 0 {
 		return
 	}

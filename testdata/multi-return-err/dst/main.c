@@ -3,6 +3,7 @@
 // -- Types --
 
 typedef struct point point;
+typedef struct pointResult pointResult;
 
 typedef struct point {
     so_int x;

@@ -6,6 +6,9 @@ type Reader interface {
 	Read(buf int) (int, error)
 }
 
+// FileFactory references FileResult before File is defined.
+type FileFactory func() (File, error)
+
 type File struct {
 	size int
 }

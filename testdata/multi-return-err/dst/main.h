@@ -5,6 +5,7 @@
 // -- Types --
 
 typedef struct main_File main_File;
+typedef struct main_FileResult main_FileResult;
 
 typedef struct main_Reader {
     void* self;
@@ -14,6 +15,9 @@ typedef struct main_Reader {
 static inline so_R_int_err main_Reader_Read(main_Reader self, so_int buf) {
     return self.Read(self.self, buf);
 }
+
+// FileFactory references FileResult before File is defined.
+typedef main_FileResult (*main_FileFactory)(void);
 
 typedef struct main_File {
     so_int size;
