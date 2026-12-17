@@ -223,10 +223,9 @@ func (g *Generator) cIntrinsic(expr ast.Expr) (string, bool) {
 	if obj == nil || obj.Pkg() == nil {
 		return "", false
 	}
+	// Match by package suffix so forks/renamed module paths still work.
 	pkgPath := obj.Pkg().Path()
-	// "antonz" is the previous module path; accept it so existing code keeps
-	// working after the rename to "BrownNPC".
-	if pkgPath != "github.com/BrownNPC/solod/so/c" && pkgPath != "github.com/antonz/solod/so/c" {
+	if pkgPath != "so/c" && !strings.HasSuffix(pkgPath, "/so/c") {
 		return "", false
 	}
 	if len(call.Args) != 1 {
