@@ -220,7 +220,13 @@ func (g *Generator) cIntrinsic(expr ast.Expr) (string, bool) {
 		return "", false
 	}
 	obj := g.types.Uses[sel.Sel]
-	if obj == nil || obj.Pkg() == nil || obj.Pkg().Path() != "github.com/BrownNPC/solod/so/c" {
+	if obj == nil || obj.Pkg() == nil {
+		return "", false
+	}
+	pkgPath := obj.Pkg().Path()
+	// "antonz" is the previous module path; accept it so existing code keeps
+	// working after the rename to "BrownNPC".
+	if pkgPath != "github.com/BrownNPC/solod/so/c" && pkgPath != "github.com/antonz/solod/so/c" {
 		return "", false
 	}
 	if len(call.Args) != 1 {
